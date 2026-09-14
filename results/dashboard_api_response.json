@@ -1,0 +1,205 @@
+﻿{
+  "chart": {
+    "labels": [
+      "Normal Traffic",
+      "Attack Traffic"
+    ],
+    "values": [
+      2909,
+      45
+    ]
+  },
+  "last_detection": {
+    "destination": "192.168.0.1",
+    "detection": "NORMAL",
+    "prediction": 0,
+    "probability": 0.035,
+    "source": "192.168.0.199",
+    "timestamp": "2026-08-21 16:57:35"
+  },
+  "pipeline": {
+    "capture": "OFFLINE",
+    "cycle": 22,
+    "database": "CONNECTED",
+    "flow_extraction": "OFFLINE",
+    "last_activity": "2026-08-21 16:48:02",
+    "last_capture": "2026-08-21 16:47:55",
+    "last_detection": "2026-08-21 16:47:59",
+    "last_error": null,
+    "last_flow": "2026-08-21 16:47:56",
+    "ml_detection": "OFFLINE",
+    "system": "OFFLINE"
+  },
+  "recent_detections": [
+    {
+      "destination": "192.168.0.1",
+      "detection": "NORMAL",
+      "prediction": 0,
+      "probability": 0.035,
+      "source": "192.168.0.199",
+      "timestamp": "2026-08-21 16:57:35"
+    },
+    {
+      "destination": "192.168.0.199",
+      "detection": "NORMAL",
+      "prediction": 0,
+      "probability": 0.025,
+      "source": "57.144.39.32",
+      "timestamp": "2026-08-21 16:57:35"
+    },
+    {
+      "destination": "142.251.216.110",
+      "detection": "NORMAL",
+      "prediction": 0,
+      "probability": 0.015,
+      "source": "192.168.0.199",
+      "timestamp": "2026-08-21 16:57:35"
+    },
+    {
+      "destination": "57.144.39.32",
+      "detection": "NORMAL",
+      "prediction": 0,
+      "probability": 0.03,
+      "source": "192.168.0.199",
+      "timestamp": "2026-08-21 16:57:35"
+    },
+    {
+      "destination": "142.251.153.119",
+      "detection": "NORMAL",
+      "prediction": 0,
+      "probability": 0.02,
+      "source": "192.168.0.199",
+      "timestamp": "2026-08-21 16:57:35"
+    },
+    {
+      "destination": "104.18.32.47",
+      "detection": "NORMAL",
+      "prediction": 0,
+      "probability": 0.1,
+      "source": "192.168.0.199",
+      "timestamp": "2026-08-21 16:57:35"
+    },
+    {
+      "destination": "192.168.0.199",
+      "detection": "NORMAL",
+      "prediction": 0,
+      "probability": 0.019983601902537836,
+      "source": "20.86.94.139",
+      "timestamp": "2026-08-21 16:57:35"
+    },
+    {
+      "destination": "142.251.36.202",
+      "detection": "NORMAL",
+      "prediction": 0,
+      "probability": 0.01,
+      "source": "192.168.0.199",
+      "timestamp": "2026-08-21 16:57:35"
+    },
+    {
+      "destination": "192.168.0.199",
+      "detection": "NORMAL",
+      "prediction": 0,
+      "probability": 0.029984158078323286,
+      "source": "104.18.39.21",
+      "timestamp": "2026-08-21 16:57:35"
+    },
+    {
+      "destination": "104.18.39.21",
+      "detection": "NORMAL",
+      "prediction": 0,
+      "probability": 0.05,
+      "source": "192.168.0.199",
+      "timestamp": "2026-08-21 16:57:35"
+    },
+    {
+      "destination": "142.251.209.106",
+      "detection": "NORMAL",
+      "prediction": 0,
+      "probability": 0.01,
+      "source": "192.168.0.199",
+      "timestamp": "2026-08-21 16:57:35"
+    },
+    {
+      "destination": "142.251.25.94",
+      "detection": "NORMAL",
+      "prediction": 0,
+      "probability": 0.0,
+      "source": "192.168.0.199",
+      "timestamp": "2026-08-21 16:57:35"
+    },
+    {
+      "destination": "192.168.0.1",
+      "detection": "NORMAL",
+      "prediction": 0,
+      "probability": 0.035,
+      "source": "192.168.0.199",
+      "timestamp": "2026-08-21 16:57:35"
+    },
+    {
+      "destination": "192.168.0.199",
+      "detection": "NORMAL",
+      "prediction": 0,
+      "probability": 0.04498360190253784,
+      "source": "142.251.30.95",
+      "timestamp": "2026-08-21 16:57:35"
+    },
+    {
+      "destination": "192.168.0.1",
+      "detection": "NORMAL",
+      "prediction": 0,
+      "probability": 0.035,
+      "source": "192.168.0.199",
+      "timestamp": "2026-08-21 16:54:13"
+    },
+    {
+      "destination": "192.168.0.199",
+      "detection": "NORMAL",
+      "prediction": 0,
+      "probability": 0.025,
+      "source": "57.144.39.32",
+      "timestamp": "2026-08-21 16:54:13"
+    },
+    {
+      "destination": "142.251.216.110",
+      "detection": "NORMAL",
+      "prediction": 0,
+      "probability": 0.015,
+      "source": "192.168.0.199",
+      "timestamp": "2026-08-21 16:54:13"
+    },
+    {
+      "destination": "57.144.39.32",
+      "detection": "NORMAL",
+      "prediction": 0,
+      "probability": 0.03,
+      "source": "192.168.0.199",
+      "timestamp": "2026-08-21 16:54:13"
+    },
+    {
+      "destination": "142.251.153.119",
+      "detection": "NORMAL",
+      "prediction": 0,
+      "probability": 0.02,
+      "source": "192.168.0.199",
+      "timestamp": "2026-08-21 16:54:13"
+    },
+    {
+      "destination": "104.18.32.47",
+      "detection": "NORMAL",
+      "prediction": 0,
+      "probability": 0.1,
+      "source": "192.168.0.199",
+      "timestamp": "2026-08-21 16:54:13"
+    }
+  ],
+  "summary": {
+    "active_alerts": 0,
+    "attack_detections": 45,
+    "attack_rate_percent": 1.52,
+    "database_status": "CONNECTED",
+    "normal_detections": 2909,
+    "total_alerts": 45,
+    "total_detections": 2954
+  }
+}
+

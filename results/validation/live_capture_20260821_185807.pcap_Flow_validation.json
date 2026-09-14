@@ -1,0 +1,15 @@
+{
+  "experiment": "live_flow_detection_check",
+  "timestamp": "2026-08-22T10:51:04",
+  "flow_file": "C:\\Users\\PC\\Desktop\\Monday\\web-anomaly-detection\\flows\\live_capture_20260821_185807.pcap_Flow.csv",
+  "model": "C:\\Users\\PC\\Desktop\\Monday\\web-anomaly-detection\\models\\web_attack_detection_pipeline.joblib",
+  "threshold": 0.13,
+  "samples": 19,
+  "ground_truth_available": false,
+  "predicted_normal": 19,
+  "predicted_attack": 0,
+  "attack_rate_percent": 0.0,
+  "maximum_attack_probability": 0.125,
+  "mean_attack_probability": 0.02973600831991175,
+  "note": "Live CICFlowMeter captures are unlabelled; classification metrics are intentionally not calculated."
+}

@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Cybersecurity Anomaly Detection | SOC Dashboard
+    </title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/dashboard.css') }}">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+
+<body>
+
+<div class="app">
+
+
+    <!-- =====================================================
+         SIDEBAR
+    ====================================================== -->
+
+    <aside class="sidebar">
+
+        <div class="brand">
+
+            <div class="brand-mark">
+                <span>◈</span>
+            </div>
+
+            <div class="brand-info">
+
+                <h2>CyberSOC</h2>
+
+                <small>
+                    AI Threat Detection
+                </small>
+
+            </div>
+
+        </div>
+
+
+        <div class="sidebar-section-title">
+            MONITORING
+        </div>
+
+
+        <nav>
+
+            <a href="#overview"
+               class="nav-link active">
+
+                <span class="nav-symbol">▦</span>
+
+                <span>Overview</span>
+
+            </a>
+
+
+            <a href="#analytics"
+               class="nav-link">
+
+                <span class="nav-symbol">◒</span>
+
+                <span>Traffic Analytics</span>
+
+            </a>
+
+
+            <a href="#detections"
+               class="nav-link">
+
+                <span class="nav-symbol">⌁</span>
+
+                <span>Detections</span>
+
+            </a>
+
+
+            
+            <a href="#alerts"
+               class="nav-link">
+
+                <span class="nav-symbol">!</span>
+
+                <span>Alerts</span>
+
+            </a>
+
+
+<a href="#pipeline"
+               class="nav-link">
+
+                <span class="nav-symbol">◉</span>
+
+                <span>Pipeline Health</span>
+
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-section-title">
+            SYSTEM
+        </div>
+
+
+        <nav>
+
+            <a href="#system"
+               class="nav-link">
+
+                <span class="nav-symbol">⚙</span>
+
+                <span>System Status</span>
+
+            </a>
+
+        </nav>
+
+
+        <!-- SIDEBAR FOOTER -->
+
+        <div class="sidebar-footer">
+
+            <div class="project-badge">
+                MASTER'S PROJECT
+            </div>
+
+            <p>
+                Anomaly Detection in Web Application
+                Traffic for Real-Time Cyberattack Detection
+            </p>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- =====================================================
+         MAIN
+    ====================================================== -->
+
+    <main class="main">
+
+
+        <!-- =================================================
+             TOP HEADER
+        ================================================== -->
+
+        <header class="top-header">
+
+            <div>
+
+                <div class="breadcrumb">
+                    SECURITY OPERATIONS CENTER
+                    <span>/</span>
+                    LIVE MONITORING
+                </div>
+
+                <h1>
+                    Real-Time Threat Dashboard
+                </h1>
+
+                <p>
+                    AI-powered network traffic anomaly detection
+                </p>
+
+            </div>
+
+
+            <div class="header-actions">
+
+
+                <div class="live-pill">
+
+                    <span class="live-pulse"></span>
+
+                    <span>
+                        LIVE
+                    </span>
+
+                </div>
+
+
+                <div class="clock"
+                     id="clock">
+                    --:--:--
+                </div>
+
+
+                <button id="refreshButton"
+                        class="refresh-button">
+
+                    <span>↻</span>
+
+                    Refresh
+
+                </button>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =================================================
+             OVERVIEW
+        ================================================== -->
+
+        <section id="overview">
+
+
+            <!-- LIVE PIPELINE -->
+
+            <div class="pipeline-banner">
+
+                <div class="pipeline-title">
+
+                    <div class="pipeline-live-dot"></div>
+
+                    <div>
+
+                        <strong>
+                            LIVE DETECTION PIPELINE
+                        </strong>
+
+                        <span>
+                            Real-time web traffic monitoring
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="pipeline-flow">
+
+                    <span>
+                        Capture
+                    </span>
+
+                    <b>→</b>
+
+                    <span>
+                        Flow Extraction
+                    </span>
+
+                    <b>→</b>
+
+                    <span>
+                        ML Detection
+                    </span>
+
+                    <b>→</b>
+
+                    <span>
+                        Database
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- KPI CARDS -->
+
+            <div class="kpi-grid">
+
+
+                <div class="kpi-card">
+
+                    <div class="kpi-top">
+
+                        <span>
+                            TOTAL DETECTIONS
+                        </span>
+
+                        <div class="kpi-icon blue">
+                            ◇
+                        </div>
+
+                    </div>
+
+                    <strong id="totalDetections">
+                        0
+                    </strong>
+
+                    <small>
+                        Traffic records analysed
+                    </small>
+
+                </div>
+
+
+
+                <div class="kpi-card">
+
+                    <div class="kpi-top">
+
+                        <span>
+                            NORMAL TRAFFIC
+                        </span>
+
+                        <div class="kpi-icon green">
+                            ✓
+                        </div>
+
+                    </div>
+
+                    <strong id="normalDetections">
+                        0
+                    </strong>
+
+                    <small class="positive">
+                        Benign traffic
+                    </small>
+
+                </div>
+
+
+
+                <div class="kpi-card threat-card">
+
+                    <div class="kpi-top">
+
+                        <span>
+                            ATTACK DETECTIONS
+                        </span>
+
+                        <div class="kpi-icon red">
+                            !
+                        </div>
+
+                    </div>
+
+                    <strong id="attackDetections">
+                        0
+                    </strong>
+
+                    <small class="danger">
+                        Potential threats detected
+                    </small>
+
+                </div>
+
+
+
+                <div class="kpi-card">
+
+                    <div class="kpi-top">
+
+                        <span>
+                            ATTACK RATE
+                        </span>
+
+                        <div class="kpi-icon orange">
+                            %
+                        </div>
+
+                    </div>
+
+                    <strong id="attackRate">
+                        0.00%
+                    </strong>
+
+                    <small>
+                        Percentage of analysed traffic
+                    </small>
+
+                </div>
+
+
+
+                <div class="kpi-card">
+
+                    <div class="kpi-top">
+
+                        <span>
+                            ACTIVE ALERTS
+                        </span>
+
+                        <div class="kpi-icon yellow">
+                            ⚠
+                        </div>
+
+                    </div>
+
+                    <strong id="activeAlerts">
+                        0
+                    </strong>
+
+                    <small>
+                        Security alerts
+                    </small>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             ANALYTICS
+        ================================================== -->
+
+        <section id="analytics"
+                 class="analytics-section">
+
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="eyebrow">
+                        TRAFFIC INTELLIGENCE
+                    </span>
+
+                    <h2>
+                        Detection Analytics
+                    </h2>
+
+                </div>
+
+                <span class="updated">
+                    Auto-refresh: 5 sec
+                </span>
+
+            </div>
+
+
+            <div class="analytics-grid">
+
+
+                <!-- LARGE CHART -->
+
+                <div class="panel large-chart">
+
+                    <div class="panel-header">
+
+                        <div>
+
+                            <h3>
+                                Traffic Classification
+                            </h3>
+
+                            <p>
+                                Distribution of analysed
+                                network traffic
+                            </p>
+
+                        </div>
+
+                        <span class="chart-live">
+                            ● LIVE
+                        </span>
+
+                    </div>
+
+
+                    <div class="chart-area">
+
+                        <canvas id="trafficChart"></canvas>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- SECURITY SCORE -->
+
+                <div class="panel security-panel">
+
+                    <div class="panel-header">
+
+                        <div>
+
+                            <h3>
+                                Security Overview
+                            </h3>
+
+                            <p>
+                                Current threat posture
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="security-ring">
+
+                        <div class="ring-center">
+
+                            <strong id="securityRate">
+                                0%
+                            </strong>
+
+                            <span>
+                                ATTACK RATE
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="security-stats">
+
+                        <div>
+
+                            <span class="legend-dot normal-dot"></span>
+
+                            <label>
+                                Normal
+                            </label>
+
+                            <strong id="overviewNormal">
+                                0
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span class="legend-dot attack-dot"></span>
+
+                            <label>
+                                Attacks
+                            </label>
+
+                            <strong id="overviewAttacks">
+                                0
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             PIPELINE HEALTH
+        ================================================== -->
+
+        <section id="pipeline"
+                 class="pipeline-section">
+
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="eyebrow">
+                        INFRASTRUCTURE
+                    </span>
+
+                    <h2>
+                        Detection Pipeline
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="health-grid">
+
+
+                <div class="health-card">
+
+                    <div class="health-icon capture">
+                        ◉
+                    </div>
+
+                    <div>
+
+                        <span>
+                            CAPTURE ENGINE
+                        </span>
+
+                        <strong id="captureStatus">
+                            CHECKING...
+                        </strong>
+
+                    </div>
+
+                    <i id="captureIndicator"></i>
+
+                </div>
+
+
+
+                <div class="health-card">
+
+                    <div class="health-icon flow">
+                        ⇩
+                    </div>
+
+                    <div>
+
+                        <span>
+                            FLOW EXTRACTION
+                        </span>
+
+                        <strong id="flowStatus">
+                            CHECKING...
+                        </strong>
+
+                    </div>
+
+                    <i id="flowIndicator"></i>
+
+                </div>
+
+
+
+                <div class="health-card">
+
+                    <div class="health-icon ml">
+                        AI
+                    </div>
+
+                    <div>
+
+                        <span>
+                            ML DETECTION
+                        </span>
+
+                        <strong id="mlStatus">
+                            CHECKING...
+                        </strong>
+
+                    </div>
+
+                    <i id="mlIndicator"></i>
+
+                </div>
+
+
+
+                <div class="health-card">
+
+                    <div class="health-icon database">
+                        DB
+                    </div>
+
+                    <div>
+
+                        <span>
+                            DATABASE
+                        </span>
+
+                        <strong id="databaseStatus">
+                            CHECKING...
+                        </strong>
+
+                    </div>
+
+                    <i id="databaseIndicator"></i>
+
+                </div>
+
+
+
+                <div class="health-card last-detection">
+
+                    <div class="health-icon time">
+                        ◷
+                    </div>
+
+                    <div>
+
+                        <span>
+                            LAST DETECTION
+                        </span>
+
+                        <strong id="lastDetection">
+                            No detection
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             DETECTIONS
+        ================================================== -->
+
+        <section id="detections"
+                 class="detections-section">
+
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="eyebrow">
+                        SECURITY EVENTS
+                    </span>
+
+                    <h2>
+                        Recent Detections
+                    </h2>
+
+                    <p>
+                        Latest network traffic classifications
+                        generated by the ML detection engine.
+                    </p>
+
+                </div>
+
+
+                <div class="event-counter"
+                     id="detectionCount">
+
+                    0 EVENTS
+
+                </div>
+
+            </div>
+
+
+            <div class="panel table-panel">
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+
+                        <tr>
+
+                            <th>
+                                TIME
+                            </th>
+
+                            <th>
+                                SOURCE
+                            </th>
+
+                            <th>
+                                DESTINATION
+                            </th>
+
+                            <th>
+                                PREDICTION
+                            </th>
+
+                            <th>
+                                CLASSIFICATION
+                            </th>
+
+                            <th>
+                                PROBABILITY
+                            </th>
+
+                        </tr>
+
+                        </thead>
+
+
+                        <tbody id="detectionsTable">
+
+                        <tr>
+
+                            <td colspan="6"
+                                class="loading">
+
+                                Loading detection data...
+
+                            </td>
+
+                        </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+        <!-- =================================================
+             ALERTS
+        ================================================== -->
+        <section id="alerts" class="alerts-section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">THREAT RESPONSE</span>
+                    <h2>Security Alerts</h2>
+                    <p>
+                        Attack events generated by the real-time
+                        machine-learning detection engine.
+                    </p>
+                </div>
+
+                <div class="event-counter" id="alertCount">
+                    0 ALERTS
+                </div>
+            </div>
+
+            <div class="panel table-panel">
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>TIME</th>
+                                <th>SOURCE</th>
+                                <th>DESTINATION</th>
+                                <th>PROBABILITY</th>
+                                <th>STATUS</th>
+                            </tr>
+                        </thead>
+                        <tbody id="alertsTable">
+                            <tr>
+                                <td colspan="5" class="loading">
+                                    No active security alerts.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </section>
+
+
+
+
+
+
+        <!-- =================================================
+             SYSTEM
+        ================================================== -->
+
+        <section id="system"
+                 class="system-section">
+
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="eyebrow">
+                        SYSTEM INFORMATION
+                    </span>
+
+                    <h2>
+                        Monitoring Status
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="system-info-grid">
+
+
+                <div>
+
+                    <span>
+                        DATABASE
+                    </span>
+
+                    <strong id="systemDatabase">
+                        CHECKING
+                    </strong>
+
+                </div>
+
+
+                <div>
+
+                    <span>
+                        TOTAL ALERTS
+                    </span>
+
+                    <strong id="totalAlerts">
+                        0
+                    </strong>
+
+                </div>
+
+
+                <div>
+
+                    <span>
+                        LAST UPDATE
+                    </span>
+
+                    <strong id="lastUpdate">
+                        --
+                    </strong>
+
+                </div>
+
+
+                <div>
+
+                    <span>
+                        MONITORING
+                    </span>
+
+                    <strong class="monitoring-text">
+                        REAL-TIME
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             FOOTER
+        ================================================== -->
+
+        <footer>
+
+            <div class="footer-line"></div>
+
+            <p>
+                AI-Based Anomaly Detection in Web Application
+                Traffic for Real-Time Cyberattack Detection
+            </p>
+
+            <span>
+                Master's Research Project
+            </span>
+
+        </footer>
+
+
+    </main>
+
+</div>
+
+
+
+<script src="{{ url_for(
+    'static',
+    filename='js/dashboard.js'
+) }}"></script>
+
+
+</body>
+
+</html>

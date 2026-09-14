@@ -1,0 +1,91 @@
+2026-08-20 08:51:05 DEBUG swing.common.SwingUtils    C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures (Access is denied)
+2026-08-20 08:51:05 DEBUG swing.common.SwingUtils    C:\Users\PC\Desktop\Monday\web-anomaly-detection\CICFlowMeter (Access is denied)
+2026-08-20 08:51:05 DEBUG swing.common.SwingUtils    C:\Users\PC\Desktop\Monday\web-anomaly-detection\dashboard (Access is denied)
+2026-08-20 08:51:05 DEBUG swing.common.SwingUtils    C:\Users\PC\Desktop\Monday\web-anomaly-detection\datasets (Access is denied)
+2026-08-20 08:51:05 DEBUG swing.common.SwingUtils    C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows (Access is denied)
+2026-08-20 08:51:05 DEBUG swing.common.SwingUtils    C:\Users\PC\Desktop\Monday\web-anomaly-detection\logs (Access is denied)
+2026-08-20 08:51:05 DEBUG swing.common.SwingUtils    C:\Users\PC\Desktop\Monday\web-anomaly-detection\models (Access is denied)
+2026-08-20 08:51:05 DEBUG swing.common.SwingUtils    C:\Users\PC\Desktop\Monday\web-anomaly-detection\notebooks (Access is denied)
+2026-08-20 08:51:05 DEBUG swing.common.SwingUtils    C:\Users\PC\Desktop\Monday\web-anomaly-detection\realtime (Access is denied)
+2026-08-20 08:51:06 DEBUG swing.common.SwingUtils    C:\Users\PC\Desktop\Monday\web-anomaly-detection\results (Access is denied)
+2026-08-20 08:51:06 DEBUG swing.common.SwingUtils    C:\Users\PC\Desktop\Monday\web-anomaly-detection\venv (Access is denied)
+2026-08-20 08:51:25 DEBUG cic.cs.unb.ca.flow.ui.FlowMonitorPane    java.lang.UnsatisfiedLinkError: com.slytechs.library.NativeLibrary.dlopen(Ljava/lang/String;)J
+2026-08-20 08:51:25 DEBUG cic.cs.unb.ca.flow.ui.FlowMonitorPane    java.lang.UnsatisfiedLinkError: com.slytechs.library.NativeLibrary.dlopen(Ljava/lang/String;)J
+2026-08-20 08:51:30 DEBUG cic.cs.unb.ca.flow.ui.FlowMonitorPane    java.lang.NoClassDefFoundError: Could not initialize class org.jnetpcap.Pcap
+2026-08-20 08:51:30 DEBUG cic.cs.unb.ca.flow.ui.FlowMonitorPane    java.lang.NoClassDefFoundError: Could not initialize class org.jnetpcap.Pcap
+2026-08-20 08:51:30 DEBUG cic.cs.unb.ca.flow.ui.FlowMonitorPane    java.lang.NoClassDefFoundError: Could not initialize class org.jnetpcap.Pcap
+2026-08-20 08:51:30 DEBUG cic.cs.unb.ca.flow.ui.FlowMonitorPane    java.lang.NoClassDefFoundError: Could not initialize class org.jnetpcap.Pcap
+2026-08-20 08:51:34 DEBUG cic.cs.unb.ca.flow.ui.FlowMonitorPane    java.lang.NoClassDefFoundError: Could not initialize class org.jnetpcap.Pcap
+2026-08-20 08:51:34 DEBUG cic.cs.unb.ca.flow.ui.FlowMonitorPane    java.lang.NoClassDefFoundError: Could not initialize class org.jnetpcap.Pcap
+2026-08-20 08:52:31 DEBUG cic.cs.unb.ca.flow.ui.FlowMonitorPane    java.lang.NoClassDefFoundError: Could not initialize class org.jnetpcap.Pcap
+2026-08-20 08:52:31 DEBUG cic.cs.unb.ca.flow.ui.FlowMonitorPane    java.lang.NoClassDefFoundError: Could not initialize class org.jnetpcap.Pcap
+2026-08-20 08:52:32 DEBUG cic.cs.unb.ca.flow.ui.FlowMonitorPane    java.lang.NoClassDefFoundError: Could not initialize class org.jnetpcap.Pcap
+2026-08-20 08:52:32 DEBUG cic.cs.unb.ca.flow.ui.FlowMonitorPane    java.lang.NoClassDefFoundError: Could not initialize class org.jnetpcap.Pcap
+2026-08-20 08:53:58 INFO  cic.cs.unb.ca.ifm.Cmd    The pcap file or folder does not exist! -> --help
+2026-08-20 08:54:15 INFO  cic.cs.unb.ca.ifm.Cmd    You select: .\captures\capture_1786962009.pcap
+2026-08-20 08:54:15 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: .\flows
+2026-08-20 08:54:16 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-20 09:05:19 INFO  cic.cs.unb.ca.ifm.Cmd    You select: .\captures\capture_1786962009.pcap
+2026-08-20 09:05:19 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: .\flows
+2026-08-20 09:05:20 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-20 09:08:22 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260820_090751.pcap
+2026-08-20 09:08:22 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-20 09:08:22 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-20 09:20:49 INFO  cic.cs.unb.ca.ifm.Cmd    You select: .\captures\live_capture_20260820_090751.pcap
+2026-08-20 09:20:49 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: .\flows
+2026-08-20 09:20:50 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-20 09:22:50 INFO  cic.cs.unb.ca.ifm.Cmd    Please select pcap!
+2026-08-20 09:26:46 INFO  cic.cs.unb.ca.ifm.Cmd    You select: .\captures\live_capture_20260820_090751.pcap
+2026-08-20 09:26:46 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: .\flows
+2026-08-20 09:26:47 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-20 09:26:47 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  86 dd 60 00*   4.-Z.|.......`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 00 00    ... :...........
+0020: 00 00 00 00  12 34 fe 80  00 00 00 00  00 00 55 a7    .....4........U.
+0030: 49 de 8f 41  b8 f9 88 00  5e b0 e0 00  00 00 fe 80    I..A....^.......
+0040: 00 00 00 00  00 00 00 00  00 00 00 00  12 34 02 01    .............4..
+0050: 7c 99 2e 9d  84 10*                                   |.....          
+
+
+2026-08-20 09:26:47 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 6 flow
+2026-08-20 09:26:47 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-08-20 09:26:47 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-20 09:26:47 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@2bd3e695254class org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=20948)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-20 09:26:47 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 16 flow
+2026-08-20 09:26:47 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-08-20 09:26:47 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagRST current has 16 flow
+2026-08-20 09:26:47 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 16 flow
+2026-08-20 09:26:47 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-08-20 09:26:47 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagRST current has 16 flow
+2026-08-20 09:26:47 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-20 09:26:47 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@2bd3e74e5d2class org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=18930)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-20 09:26:47 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on .\captures\live_capture_20260820_090751.pcap

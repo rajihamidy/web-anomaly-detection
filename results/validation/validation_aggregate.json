@@ -1,0 +1,16 @@
+{
+    "dataset": "datasets\\CIC-IDS-2017",
+    "files_processed": 8,
+    "total_rows": 2830743,
+    "normal": 2273097,
+    "attack": 557646,
+    "threshold": 0.13,
+    "accuracy": 0.9973932638886681,
+    "precision": 0.9871214468454272,
+    "recall": 0.999811708503244,
+    "f1": 0.9934260522191861,
+    "TN": 2265823,
+    "FP": 7274,
+    "FN": 105,
+    "TP": 557541
+}

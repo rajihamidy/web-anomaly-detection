@@ -1,0 +1,1167 @@
+2026-08-25 10:17:12 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_101700.pcap
+2026-08-25 10:17:12 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:17:12 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:17:13 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-08-25 10:17:13 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:17:13 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@2bb28c8c88cclass org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=27820)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:17:13 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 29 flow
+2026-08-25 10:17:13 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-08-25 10:17:13 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 30 flow
+2026-08-25 10:17:13 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-08-25 10:17:13 WARN  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow received 2 FIN packets
+2026-08-25 10:17:13 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_101700.pcap
+2026-08-25 10:17:31 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_101719.pcap
+2026-08-25 10:17:31 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:17:32 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:17:32 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-08-25 10:17:32 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 17 flow
+2026-08-25 10:17:32 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:17:32 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@14965f9d246class org.jnetpcap.protocol.network.Ip4: size=20 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=30310)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:17:32 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 21 flow
+2026-08-25 10:17:32 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 21 flow
+2026-08-25 10:17:32 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_101719.pcap
+2026-08-25 10:17:50 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_101738.pcap
+2026-08-25 10:17:50 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:17:50 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:17:51 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_101738.pcap
+2026-08-25 10:18:08 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_101756.pcap
+2026-08-25 10:18:08 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:18:08 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:18:08 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:18:08 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@226cf31add0class org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=27968)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:18:08 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_101756.pcap
+2026-08-25 10:18:25 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_101813.pcap
+2026-08-25 10:18:25 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:18:26 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:18:26 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 00 00  00 fb 1a 09  c0 99 1f 9d* 86 dd 60 09    33...........`.
+0010: c0 91 00 55  11 ff fe 80  00 00 00 00  00 00 18 09    ...U............
+0020: c0 ff fe 99  1f 9d ff 02  00 00 00 00  00 00 00 00    ...............
+0030: 00 00 00 00  00 fb 14 e9  14 e9 00 55  27 95 00 8c    ...........U'...
+0040: 00 00 00 03  00 00 00 00  00 00 0b 5f  67 6f 6f 67    ..........._goog
+0050: 6c 65 63 61  73 74 04 5f  74 63 70 05  6c 6f 63 61    lecast._tcp.loca
+0060: 6c 00 00 0c  00 01 09 5f  36 37 34 41  30 32 34 33    l......_674A0243
+0070: 04 5f 73 75  62 c0 0c 00  0c 00 01 09  5f 38 45 36    ._sub......._8E6
+0080: 43 38 36 36  44 c0 32 00  0c 00 01*                   C866D.2....     
+
+
+2026-08-25 10:18:26 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:18:26 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@1f26cdca7c0class org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=26416)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:18:26 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-08-25 10:18:26 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 17 flow
+2026-08-25 10:18:26 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_101813.pcap
+2026-08-25 10:18:43 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_101831.pcap
+2026-08-25 10:18:43 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:18:43 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:18:43 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:18:43 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@23ecbe850c8class org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=4152)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:18:43 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 00 00  00 fb 1a 09  c0 99 1f 9d* 86 dd 60 09    33...........`.
+0010: c0 91 00 55  11 ff fe 80  00 00 00 00  00 00 18 09    ...U............
+0020: c0 ff fe 99  1f 9d ff 02  00 00 00 00  00 00 00 00    ...............
+0030: 00 00 00 00  00 fb 14 e9  14 e9 00 55  27 94 00 8d    ...........U'...
+0040: 00 00 00 03  00 00 00 00  00 00 0b 5f  67 6f 6f 67    ..........._goog
+0050: 6c 65 63 61  73 74 04 5f  74 63 70 05  6c 6f 63 61    lecast._tcp.loca
+0060: 6c 00 00 0c  00 01 09 5f  36 37 34 41  30 32 34 33    l......_674A0243
+0070: 04 5f 73 75  62 c0 0c 00  0c 00 01 09  5f 38 45 36    ._sub......._8E6
+0080: 43 38 36 36  44 c0 32 00  0c 00 01*                   C866D.2....     
+
+
+2026-08-25 10:18:43 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 ff 41  b8 f9 7c 99  2e 9d 84 10* 86 dd 60 00    33.A..|.......`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 00 00    ... :...........
+0020: 00 00 00 00  12 34 ff 02  00 00 00 00  00 00 00 00    .....4..........
+0030: 00 01 ff 41  b8 f9 87 00  9a 26 00 00  00 00 fe 80    ...A.....&......
+0040: 00 00 00 00  00 00 55 a7  49 de 8f 41  b8 f9 01 01    ......U.I..A....
+0050: 7c 99 2e 9d  84 10*                                   |.....          
+
+
+2026-08-25 10:18:43 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_101831.pcap
+2026-08-25 10:19:01 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_101849.pcap
+2026-08-25 10:19:01 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:19:01 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:19:01 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 3 flow
+2026-08-25 10:19:01 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-08-25 10:19:01 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 5 flow
+2026-08-25 10:19:01 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 15 flow
+2026-08-25 10:19:01 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 15 flow
+2026-08-25 10:19:01 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-08-25 10:19:01 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:19:01 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@1b568b1b31cclass org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=29324)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:19:01 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 00 00  00 fb 1a 09  c0 99 1f 9d* 86 dd 60 09    33...........`.
+0010: c0 91 00 55  11 ff fe 80  00 00 00 00  00 00 18 09    ...U............
+0020: c0 ff fe 99  1f 9d ff 02  00 00 00 00  00 00 00 00    ...............
+0030: 00 00 00 00  00 fb 14 e9  14 e9 00 55  27 93 00 8e    ...........U'...
+0040: 00 00 00 03  00 00 00 00  00 00 0b 5f  67 6f 6f 67    ..........._goog
+0050: 6c 65 63 61  73 74 04 5f  74 63 70 05  6c 6f 63 61    lecast._tcp.loca
+0060: 6c 00 00 0c  00 01 09 5f  36 37 34 41  30 32 34 33    l......_674A0243
+0070: 04 5f 73 75  62 c0 0c 00  0c 00 01 09  5f 38 45 36    ._sub......._8E6
+0080: 43 38 36 36  44 c0 32 00  0c 00 01*                   C866D.2....     
+
+
+2026-08-25 10:19:01 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_101849.pcap
+2026-08-25 10:19:19 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_101907.pcap
+2026-08-25 10:19:19 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:19:19 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:19:19 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagRST current has 7 flow
+2026-08-25 10:19:19 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 9 flow
+2026-08-25 10:19:19 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 10 flow
+2026-08-25 10:19:19 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:19:19 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@23aff7af122class org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=5426)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:19:20 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 00 00  00 fb 1a 09  c0 99 1f 9d* 86 dd 60 09    33...........`.
+0010: c0 91 00 55  11 ff fe 80  00 00 00 00  00 00 18 09    ...U............
+0020: c0 ff fe 99  1f 9d ff 02  00 00 00 00  00 00 00 00    ...............
+0030: 00 00 00 00  00 fb 14 e9  14 e9 00 55  27 92 00 8f    ...........U'...
+0040: 00 00 00 03  00 00 00 00  00 00 0b 5f  67 6f 6f 67    ..........._goog
+0050: 6c 65 63 61  73 74 04 5f  74 63 70 05  6c 6f 63 61    lecast._tcp.loca
+0060: 6c 00 00 0c  00 01 09 5f  36 37 34 41  30 32 34 33    l......_674A0243
+0070: 04 5f 73 75  62 c0 0c 00  0c 00 01 09  5f 38 45 36    ._sub......._8E6
+0080: 43 38 36 36  44 c0 32 00  0c 00 01*                   C866D.2....     
+
+
+2026-08-25 10:19:20 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_101907.pcap
+2026-08-25 10:19:37 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_101925.pcap
+2026-08-25 10:19:37 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:19:37 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:19:37 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:19:37 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@2b048c89ff8class org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=17432)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:19:37 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_101925.pcap
+2026-08-25 10:19:54 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_101943.pcap
+2026-08-25 10:19:54 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:19:55 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:19:55 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:19:55 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@157e9e6459eclass org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=1294)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:19:55 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_101943.pcap
+2026-08-25 10:20:12 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102000.pcap
+2026-08-25 10:20:12 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:20:12 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:20:13 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:20:13 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@202c8cea92cclass org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=26780)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:20:13 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102000.pcap
+2026-08-25 10:20:29 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102018.pcap
+2026-08-25 10:20:29 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:20:30 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:20:30 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-08-25 10:20:30 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 9 flow
+2026-08-25 10:20:30 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  86 dd 60 00*   4.-Z.|.......`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 00 00    ... :...........
+0020: 00 00 00 00  12 34 fe 80  00 00 00 00  00 00 55 a7    .....4........U.
+0030: 49 de 8f 41  b8 f9 88 00  5e b0 e0 00  00 00 fe 80    I..A....^.......
+0040: 00 00 00 00  00 00 00 00  00 00 00 00  12 34 02 01    .............4..
+0050: 7c 99 2e 9d  84 10*                                   |.....          
+
+
+2026-08-25 10:20:30 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:20:30 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@12387ed7f4eclass org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=9070)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:20:30 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102018.pcap
+2026-08-25 10:20:47 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102035.pcap
+2026-08-25 10:20:47 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:20:47 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:20:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-08-25 10:20:48 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagRST current has 19 flow
+2026-08-25 10:20:48 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-08-25 10:20:48 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102035.pcap
+2026-08-25 10:21:05 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102053.pcap
+2026-08-25 10:21:05 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:21:05 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:21:05 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 00 00  00 fb 1a 09  c0 99 1f 9d* 86 dd 60 09    33...........`.
+0010: c0 91 00 55  11 ff fe 80  00 00 00 00  00 00 18 09    ...U............
+0020: c0 ff fe 99  1f 9d ff 02  00 00 00 00  00 00 00 00    ...............
+0030: 00 00 00 00  00 fb 14 e9  14 e9 00 55  27 8d 00 94    ...........U'...
+0040: 00 00 00 03  00 00 00 00  00 00 0b 5f  67 6f 6f 67    ..........._goog
+0050: 6c 65 63 61  73 74 04 5f  74 63 70 05  6c 6f 63 61    lecast._tcp.loca
+0060: 6c 00 00 0c  00 01 09 5f  36 37 34 41  30 32 34 33    l......_674A0243
+0070: 04 5f 73 75  62 c0 0c 00  0c 00 01 09  5f 38 45 36    ._sub......._8E6
+0080: 43 38 36 36  44 c0 32 00  0c 00 01*                   C866D.2....     
+
+
+2026-08-25 10:21:05 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 27 flow
+2026-08-25 10:21:06 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:21:06 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@1ef6af30a4eclass org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=11838)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:21:06 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102053.pcap
+2026-08-25 10:21:22 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102111.pcap
+2026-08-25 10:21:22 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:21:22 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:21:23 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 6 flow
+2026-08-25 10:21:23 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-08-25 10:21:23 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagRST current has 11 flow
+2026-08-25 10:21:23 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagRST current has 12 flow
+2026-08-25 10:21:23 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-08-25 10:21:23 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 13 flow
+2026-08-25 10:21:23 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 00 00  00 fb 1a 09  c0 99 1f 9d* 86 dd 60 09    33...........`.
+0010: c0 91 00 55  11 ff fe 80  00 00 00 00  00 00 18 09    ...U............
+0020: c0 ff fe 99  1f 9d ff 02  00 00 00 00  00 00 00 00    ...............
+0030: 00 00 00 00  00 fb 14 e9  14 e9 00 55  27 8c 00 95    ...........U'...
+0040: 00 00 00 03  00 00 00 00  00 00 0b 5f  67 6f 6f 67    ..........._goog
+0050: 6c 65 63 61  73 74 04 5f  74 63 70 05  6c 6f 63 61    lecast._tcp.loca
+0060: 6c 00 00 0c  00 01 09 5f  36 37 34 41  30 32 34 33    l......_674A0243
+0070: 04 5f 73 75  62 c0 0c 00  0c 00 01 09  5f 38 45 36    ._sub......._8E6
+0080: 43 38 36 36  44 c0 32 00  0c 00 01*                   C866D.2....     
+
+
+2026-08-25 10:21:23 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagRST current has 22 flow
+2026-08-25 10:21:23 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagRST current has 21 flow
+2026-08-25 10:21:23 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 21 flow
+2026-08-25 10:21:23 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 20 flow
+2026-08-25 10:21:23 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 21 flow
+2026-08-25 10:21:23 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  86 dd 60 00*   4.-Z.|.......`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 00 00    ... :...........
+0020: 00 00 00 00  12 34 fe 80  00 00 00 00  00 00 55 a7    .....4........U.
+0030: 49 de 8f 41  b8 f9 88 00  5e b0 e0 00  00 00 fe 80    I..A....^.......
+0040: 00 00 00 00  00 00 00 00  00 00 00 00  12 34 02 01    .............4..
+0050: 7c 99 2e 9d  84 10*                                   |.....          
+
+
+2026-08-25 10:21:23 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:21:23 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@1c9f33c7accclass org.jnetpcap.protocol.network.Ip4: size=20 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=7916)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:21:23 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-08-25 10:21:23 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 23 flow
+2026-08-25 10:21:23 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 24 flow
+2026-08-25 10:21:23 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-08-25 10:21:23 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102111.pcap
+2026-08-25 10:21:40 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102129.pcap
+2026-08-25 10:21:40 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:21:40 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:21:41 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:21:41 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@23628ee4188class org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=248)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:21:41 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 00 00  00 fb 1a 09  c0 99 1f 9d* 86 dd 60 09    33...........`.
+0010: c0 91 00 55  11 ff fe 80  00 00 00 00  00 00 18 09    ...U............
+0020: c0 ff fe 99  1f 9d ff 02  00 00 00 00  00 00 00 00    ...............
+0030: 00 00 00 00  00 fb 14 e9  14 e9 00 55  27 8b 00 96    ...........U'...
+0040: 00 00 00 03  00 00 00 00  00 00 0b 5f  67 6f 6f 67    ..........._goog
+0050: 6c 65 63 61  73 74 04 5f  74 63 70 05  6c 6f 63 61    lecast._tcp.loca
+0060: 6c 00 00 0c  00 01 09 5f  36 37 34 41  30 32 34 33    l......_674A0243
+0070: 04 5f 73 75  62 c0 0c 00  0c 00 01 09  5f 38 45 36    ._sub......._8E6
+0080: 43 38 36 36  44 c0 32 00  0c 00 01*                   C866D.2....     
+
+
+2026-08-25 10:21:41 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102129.pcap
+2026-08-25 10:21:57 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102145.pcap
+2026-08-25 10:21:57 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:21:57 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:21:57 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:21:57 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@1dae9ef6686class org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=2726)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:21:57 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-08-25 10:21:57 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 18 flow
+2026-08-25 10:21:57 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 25 flow
+2026-08-25 10:21:57 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 00 00  00 fb 1a 09  c0 99 1f 9d* 86 dd 60 09    33...........`.
+0010: c0 91 00 55  11 ff fe 80  00 00 00 00  00 00 18 09    ...U............
+0020: c0 ff fe 99  1f 9d ff 02  00 00 00 00  00 00 00 00    ...............
+0030: 00 00 00 00  00 fb 14 e9  14 e9 00 55  27 8a 00 97    ...........U'...
+0040: 00 00 00 03  00 00 00 00  00 00 0b 5f  67 6f 6f 67    ..........._goog
+0050: 6c 65 63 61  73 74 04 5f  74 63 70 05  6c 6f 63 61    lecast._tcp.loca
+0060: 6c 00 00 0c  00 01 09 5f  36 37 34 41  30 32 34 33    l......_674A0243
+0070: 04 5f 73 75  62 c0 0c 00  0c 00 01 09  5f 38 45 36    ._sub......._8E6
+0080: 43 38 36 36  44 c0 32 00  0c 00 01*                   C866D.2....     
+
+
+2026-08-25 10:21:57 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102145.pcap
+2026-08-25 10:22:14 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102203.pcap
+2026-08-25 10:22:14 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:22:15 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:22:15 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagRST current has 2 flow
+2026-08-25 10:22:15 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 5 flow
+2026-08-25 10:22:15 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-08-25 10:22:15 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:22:15 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@1e836ef8abaclass org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=18986)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:22:15 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102203.pcap
+2026-08-25 10:22:32 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102220.pcap
+2026-08-25 10:22:32 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:22:32 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:22:33 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-08-25 10:22:33 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 3 flow
+2026-08-25 10:22:33 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:22:33 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@163d87d95aaclass org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=21786)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:22:33 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-08-25 10:22:33 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 11 flow
+2026-08-25 10:22:33 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-08-25 10:22:33 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagRST current has 14 flow
+2026-08-25 10:22:33 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagRST current has 14 flow
+2026-08-25 10:22:33 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagRST current has 15 flow
+2026-08-25 10:22:33 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 15 flow
+2026-08-25 10:22:33 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 16 flow
+2026-08-25 10:22:33 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-08-25 10:22:33 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 22 flow
+2026-08-25 10:22:33 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102220.pcap
+2026-08-25 10:22:50 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102238.pcap
+2026-08-25 10:22:50 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:22:50 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:22:50 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 9 flow
+2026-08-25 10:22:50 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:22:50 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@18079ebbcb6class org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=31782)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:22:50 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102238.pcap
+2026-08-25 10:23:07 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102255.pcap
+2026-08-25 10:23:07 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:23:07 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:23:08 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:23:08 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@1bc21fa67d4class org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=3060)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:23:08 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102255.pcap
+2026-08-25 10:23:25 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102313.pcap
+2026-08-25 10:23:25 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:23:25 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:23:25 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:23:25 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@1f9b5d242f8class org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=616)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:23:25 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 00 00  00 fb 1a 09  c0 99 1f 9d* 86 dd 60 09    33...........`.
+0010: c0 91 00 55  11 ff fe 80  00 00 00 00  00 00 18 09    ...U............
+0020: c0 ff fe 99  1f 9d ff 02  00 00 00 00  00 00 00 00    ...............
+0030: 00 00 00 00  00 fb 14 e9  14 e9 00 55  27 86 00 9b    ...........U'...
+0040: 00 00 00 03  00 00 00 00  00 00 0b 5f  67 6f 6f 67    ..........._goog
+0050: 6c 65 63 61  73 74 04 5f  74 63 70 05  6c 6f 63 61    lecast._tcp.loca
+0060: 6c 00 00 0c  00 01 09 5f  36 37 34 41  30 32 34 33    l......_674A0243
+0070: 04 5f 73 75  62 c0 0c 00  0c 00 01 09  5f 38 45 36    ._sub......._8E6
+0080: 43 38 36 36  44 c0 32 00  0c 00 01*                   C866D.2....     
+
+
+2026-08-25 10:23:25 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102313.pcap
+2026-08-25 10:23:42 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102330.pcap
+2026-08-25 10:23:42 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:23:42 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:23:42 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:23:42 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@28eacfd4686class org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=1526)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:23:42 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 00 00  00 fb 1a 09  c0 99 1f 9d* 86 dd 60 09    33...........`.
+0010: c0 91 00 55  11 ff fe 80  00 00 00 00  00 00 18 09    ...U............
+0020: c0 ff fe 99  1f 9d ff 02  00 00 00 00  00 00 00 00    ...............
+0030: 00 00 00 00  00 fb 14 e9  14 e9 00 55  27 85 00 9c    ...........U'...
+0040: 00 00 00 03  00 00 00 00  00 00 0b 5f  67 6f 6f 67    ..........._goog
+0050: 6c 65 63 61  73 74 04 5f  74 63 70 05  6c 6f 63 61    lecast._tcp.loca
+0060: 6c 00 00 0c  00 01 09 5f  36 37 34 41  30 32 34 33    l......_674A0243
+0070: 04 5f 73 75  62 c0 0c 00  0c 00 01 09  5f 38 45 36    ._sub......._8E6
+0080: 43 38 36 36  44 c0 32 00  0c 00 01*                   C866D.2....     
+
+
+2026-08-25 10:23:42 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102330.pcap
+2026-08-25 10:23:59 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102348.pcap
+2026-08-25 10:23:59 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:24:00 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:24:00 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-08-25 10:24:00 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 4 flow
+2026-08-25 10:24:00 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 4 flow
+2026-08-25 10:24:00 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 4 flow
+2026-08-25 10:24:00 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:24:00 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@263f8e6c5c8class org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=27112)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:24:00 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 00 00  00 fb 1a 09  c0 99 1f 9d* 86 dd 60 09    33...........`.
+0010: c0 91 00 55  11 ff fe 80  00 00 00 00  00 00 18 09    ...U............
+0020: c0 ff fe 99  1f 9d ff 02  00 00 00 00  00 00 00 00    ...............
+0030: 00 00 00 00  00 fb 14 e9  14 e9 00 55  27 84 00 9d    ...........U'...
+0040: 00 00 00 03  00 00 00 00  00 00 0b 5f  67 6f 6f 67    ..........._goog
+0050: 6c 65 63 61  73 74 04 5f  74 63 70 05  6c 6f 63 61    lecast._tcp.loca
+0060: 6c 00 00 0c  00 01 09 5f  36 37 34 41  30 32 34 33    l......_674A0243
+0070: 04 5f 73 75  62 c0 0c 00  0c 00 01 09  5f 38 45 36    ._sub......._8E6
+0080: 43 38 36 36  44 c0 32 00  0c 00 01*                   C866D.2....     
+
+
+2026-08-25 10:24:00 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 17 flow
+2026-08-25 10:24:00 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 18 flow
+2026-08-25 10:24:00 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102348.pcap
+2026-08-25 10:24:17 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102405.pcap
+2026-08-25 10:24:17 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:24:17 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:24:17 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  86 dd 60 00*   4.-Z.|.......`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 00 00    ... :...........
+0020: 00 00 00 00  12 34 fe 80  00 00 00 00  00 00 55 a7    .....4........U.
+0030: 49 de 8f 41  b8 f9 88 00  5e b0 e0 00  00 00 fe 80    I..A....^.......
+0040: 00 00 00 00  00 00 00 00  00 00 00 00  12 34 02 01    .............4..
+0050: 7c 99 2e 9d  84 10*                                   |.....          
+
+
+2026-08-25 10:24:17 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 20 flow
+2026-08-25 10:24:17 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102405.pcap
+2026-08-25 10:24:34 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102422.pcap
+2026-08-25 10:24:34 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:24:34 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:24:34 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagRST current has 3 flow
+2026-08-25 10:24:35 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:24:35 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@1b65cda1632class org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=14914)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:24:35 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102422.pcap
+2026-08-25 10:24:51 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102440.pcap
+2026-08-25 10:24:51 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:24:51 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:24:52 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  86 dd 60 00*   4.-Z.|.......`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 00 00    ... :...........
+0020: 00 00 00 00  12 34 fe 80  00 00 00 00  00 00 55 a7    .....4........U.
+0030: 49 de 8f 41  b8 f9 88 00  5e b0 e0 00  00 00 fe 80    I..A....^.......
+0040: 00 00 00 00  00 00 00 00  00 00 00 00  12 34 02 01    .............4..
+0050: 7c 99 2e 9d  84 10*                                   |.....          
+
+
+2026-08-25 10:24:52 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:24:52 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@261e7d53d54class org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=24932)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:24:52 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102440.pcap
+2026-08-25 10:25:08 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102457.pcap
+2026-08-25 10:25:08 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:25:08 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:25:09 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:25:09 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@2245ee44f50class org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=3776)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:25:09 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagRST current has 14 flow
+2026-08-25 10:25:09 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 14 flow
+2026-08-25 10:25:09 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102457.pcap
+2026-08-25 10:25:26 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102514.pcap
+2026-08-25 10:25:26 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:25:26 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:25:26 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 00 00  00 fb 1a 09  c0 99 1f 9d* 86 dd 60 09    33...........`.
+0010: c0 91 00 55  11 ff fe 80  00 00 00 00  00 00 18 09    ...U............
+0020: c0 ff fe 99  1f 9d ff 02  00 00 00 00  00 00 00 00    ...............
+0030: 00 00 00 00  00 fb 14 e9  14 e9 00 55  27 80 00 a1    ...........U'...
+0040: 00 00 00 03  00 00 00 00  00 00 0b 5f  67 6f 6f 67    ..........._goog
+0050: 6c 65 63 61  73 74 04 5f  74 63 70 05  6c 6f 63 61    lecast._tcp.loca
+0060: 6c 00 00 0c  00 01 09 5f  36 37 34 41  30 32 34 33    l......_674A0243
+0070: 04 5f 73 75  62 c0 0c 00  0c 00 01 09  5f 38 45 36    ._sub......._8E6
+0080: 43 38 36 36  44 c0 32 00  0c 00 01*                   C866D.2....     
+
+
+2026-08-25 10:25:26 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:25:26 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@21100ee8b3aclass org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=19114)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:25:26 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102514.pcap
+2026-08-25 10:25:43 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102531.pcap
+2026-08-25 10:25:43 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:25:43 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:25:43 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 00 00  00 fb 1a 09  c0 99 1f 9d* 86 dd 60 09    33...........`.
+0010: c0 91 00 55  11 ff fe 80  00 00 00 00  00 00 18 09    ...U............
+0020: c0 ff fe 99  1f 9d ff 02  00 00 00 00  00 00 00 00    ...............
+0030: 00 00 00 00  00 fb 14 e9  14 e9 00 55  27 7f 00 a2    ...........U'...
+0040: 00 00 00 03  00 00 00 00  00 00 0b 5f  67 6f 6f 67    ..........._goog
+0050: 6c 65 63 61  73 74 04 5f  74 63 70 05  6c 6f 63 61    lecast._tcp.loca
+0060: 6c 00 00 0c  00 01 09 5f  36 37 34 41  30 32 34 33    l......_674A0243
+0070: 04 5f 73 75  62 c0 0c 00  0c 00 01 09  5f 38 45 36    ._sub......._8E6
+0080: 43 38 36 36  44 c0 32 00  0c 00 01*                   C866D.2....     
+
+
+2026-08-25 10:25:43 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:25:43 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@1b407bd8d6aclass org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=19674)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:25:43 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102531.pcap
+2026-08-25 10:26:00 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102549.pcap
+2026-08-25 10:26:00 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:26:00 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:26:01 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 2 flow
+2026-08-25 10:26:01 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:26:01 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@14c7fee59aeclass org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=6430)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:26:01 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-08-25 10:26:01 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 10 flow
+2026-08-25 10:26:01 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-08-25 10:26:01 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 29 flow
+2026-08-25 10:26:01 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 00 00  00 fb 1a 09  c0 99 1f 9d* 86 dd 60 09    33...........`.
+0010: c0 91 00 55  11 ff fe 80  00 00 00 00  00 00 18 09    ...U............
+0020: c0 ff fe 99  1f 9d ff 02  00 00 00 00  00 00 00 00    ...............
+0030: 00 00 00 00  00 fb 14 e9  14 e9 00 55  27 7e 00 a3    ...........U'~..
+0040: 00 00 00 03  00 00 00 00  00 00 0b 5f  67 6f 6f 67    ..........._goog
+0050: 6c 65 63 61  73 74 04 5f  74 63 70 05  6c 6f 63 61    lecast._tcp.loca
+0060: 6c 00 00 0c  00 01 09 5f  36 37 34 41  30 32 34 33    l......_674A0243
+0070: 04 5f 73 75  62 c0 0c 00  0c 00 01 09  5f 38 45 36    ._sub......._8E6
+0080: 43 38 36 36  44 c0 32 00  0c 00 01*                   C866D.2....     
+
+
+2026-08-25 10:26:01 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 33 flow
+2026-08-25 10:26:01 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-08-25 10:26:01 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 35 flow
+2026-08-25 10:26:01 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-08-25 10:26:01 WARN  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow received 2 FIN packets
+2026-08-25 10:26:01 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102549.pcap
+2026-08-25 10:26:18 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102606.pcap
+2026-08-25 10:26:18 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:26:18 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:26:18 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:26:18 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@259457d7bd0class org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=15168)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:26:18 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 00 00  00 fb 1a 09  c0 99 1f 9d* 86 dd 60 09    33...........`.
+0010: c0 91 00 55  11 ff fe 80  00 00 00 00  00 00 18 09    ...U............
+0020: c0 ff fe 99  1f 9d ff 02  00 00 00 00  00 00 00 00    ...............
+0030: 00 00 00 00  00 fb 14 e9  14 e9 00 55  27 7d 00 a4    ...........U'}..
+0040: 00 00 00 03  00 00 00 00  00 00 0b 5f  67 6f 6f 67    ..........._goog
+0050: 6c 65 63 61  73 74 04 5f  74 63 70 05  6c 6f 63 61    lecast._tcp.loca
+0060: 6c 00 00 0c  00 01 09 5f  36 37 34 41  30 32 34 33    l......_674A0243
+0070: 04 5f 73 75  62 c0 0c 00  0c 00 01 09  5f 38 45 36    ._sub......._8E6
+0080: 43 38 36 36  44 c0 32 00  0c 00 01*                   C866D.2....     
+
+
+2026-08-25 10:26:18 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102606.pcap
+2026-08-25 10:26:35 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102624.pcap
+2026-08-25 10:26:35 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:26:35 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:26:36 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-08-25 10:26:36 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 14 flow
+2026-08-25 10:26:36 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:26:36 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@216c4fcd59cclass org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=31164)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:26:36 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102624.pcap
+2026-08-25 10:26:52 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102641.pcap
+2026-08-25 10:26:52 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:26:52 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:26:53 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:26:53 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@2cbebdd4bd4class org.jnetpcap.protocol.network.Ip4: size=20 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=2884)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:26:53 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 40 flow
+2026-08-25 10:26:53 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  86 dd 60 00*   4.-Z.|.......`.
+0010: 00 00 00 20  3a ff fe 80  00 00 00 00  00 00 00 00    ... :...........
+0020: 00 00 00 00  12 34 fe 80  00 00 00 00  00 00 55 a7    .....4........U.
+0030: 49 de 8f 41  b8 f9 88 00  5e b0 e0 00  00 00 fe 80    I..A....^.......
+0040: 00 00 00 00  00 00 00 00  00 00 00 00  12 34 02 01    .............4..
+0050: 7c 99 2e 9d  84 10*                                   |.....          
+
+
+2026-08-25 10:26:53 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102641.pcap
+2026-08-25 10:27:10 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102658.pcap
+2026-08-25 10:27:10 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:27:10 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:27:10 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 3 flow
+2026-08-25 10:27:11 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:27:11 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@269b53d2fceclass org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=21470)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:27:11 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102658.pcap
+2026-08-25 10:27:27 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102716.pcap
+2026-08-25 10:27:27 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:27:27 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:27:28 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:27:28 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@2767fdbff18class org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=9000)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:27:28 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102716.pcap
+2026-08-25 10:27:44 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102733.pcap
+2026-08-25 10:27:44 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:27:45 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:27:45 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:27:45 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@26b5ed742aaclass org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=538)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:27:45 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 00 00  00 fb 1a 09  c0 99 1f 9d* 86 dd 60 09    33...........`.
+0010: c0 91 00 55  11 ff fe 80  00 00 00 00  00 00 18 09    ...U............
+0020: c0 ff fe 99  1f 9d ff 02  00 00 00 00  00 00 00 00    ...............
+0030: 00 00 00 00  00 fb 14 e9  14 e9 00 55  27 79 00 a8    ...........U'y..
+0040: 00 00 00 03  00 00 00 00  00 00 0b 5f  67 6f 6f 67    ..........._goog
+0050: 6c 65 63 61  73 74 04 5f  74 63 70 05  6c 6f 63 61    lecast._tcp.loca
+0060: 6c 00 00 0c  00 01 09 5f  36 37 34 41  30 32 34 33    l......_674A0243
+0070: 04 5f 73 75  62 c0 0c 00  0c 00 01 09  5f 38 45 36    ._sub......._8E6
+0080: 43 38 36 36  44 c0 32 00  0c 00 01*                   C866D.2....     
+
+
+2026-08-25 10:27:45 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102733.pcap
+2026-08-25 10:28:02 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102750.pcap
+2026-08-25 10:28:02 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:28:02 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:28:02 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:28:02 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@16ed4bcbabeclass org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=24286)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:28:02 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 10 flow
+2026-08-25 10:28:02 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 00 00  00 fb 1a 09  c0 99 1f 9d* 86 dd 60 09    33...........`.
+0010: c0 91 00 55  11 ff fe 80  00 00 00 00  00 00 18 09    ...U............
+0020: c0 ff fe 99  1f 9d ff 02  00 00 00 00  00 00 00 00    ...............
+0030: 00 00 00 00  00 fb 14 e9  14 e9 00 55  27 78 00 a9    ...........U'x..
+0040: 00 00 00 03  00 00 00 00  00 00 0b 5f  67 6f 6f 67    ..........._goog
+0050: 6c 65 63 61  73 74 04 5f  74 63 70 05  6c 6f 63 61    lecast._tcp.loca
+0060: 6c 00 00 0c  00 01 09 5f  36 37 34 41  30 32 34 33    l......_674A0243
+0070: 04 5f 73 75  62 c0 0c 00  0c 00 01 09  5f 38 45 36    ._sub......._8E6
+0080: 43 38 36 36  44 c0 32 00  0c 00 01*                   C866D.2....     
+
+
+2026-08-25 10:28:02 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102750.pcap
+2026-08-25 10:28:19 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102807.pcap
+2026-08-25 10:28:19 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:28:19 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:28:19 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:28:19 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@15816d26084class org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=8180)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:28:19 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 00 00  00 fb 1a 09  c0 99 1f 9d* 86 dd 60 09    33...........`.
+0010: c0 91 00 55  11 ff fe 80  00 00 00 00  00 00 18 09    ...U............
+0020: c0 ff fe 99  1f 9d ff 02  00 00 00 00  00 00 00 00    ...............
+0030: 00 00 00 00  00 fb 14 e9  14 e9 00 55  27 77 00 aa    ...........U'w..
+0040: 00 00 00 03  00 00 00 00  00 00 0b 5f  67 6f 6f 67    ..........._goog
+0050: 6c 65 63 61  73 74 04 5f  74 63 70 05  6c 6f 63 61    lecast._tcp.loca
+0060: 6c 00 00 0c  00 01 09 5f  36 37 34 41  30 32 34 33    l......_674A0243
+0070: 04 5f 73 75  62 c0 0c 00  0c 00 01 09  5f 38 45 36    ._sub......._8E6
+0080: 43 38 36 36  44 c0 32 00  0c 00 01*                   C866D.2....     
+
+
+2026-08-25 10:28:19 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102807.pcap
+2026-08-25 10:28:37 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102826.pcap
+2026-08-25 10:28:37 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:28:38 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:28:38 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 11 flow
+2026-08-25 10:28:38 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:28:38 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@1139afcb776class org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=23446)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:28:38 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*33 33 00 00  00 fb 1a 09  c0 99 1f 9d* 86 dd 60 09    33...........`.
+0010: c0 91 00 55  11 ff fe 80  00 00 00 00  00 00 18 09    ...U............
+0020: c0 ff fe 99  1f 9d ff 02  00 00 00 00  00 00 00 00    ...............
+0030: 00 00 00 00  00 fb 14 e9  14 e9 00 55  27 76 00 ab    ...........U'v..
+0040: 00 00 00 03  00 00 00 00  00 00 0b 5f  67 6f 6f 67    ..........._goog
+0050: 6c 65 63 61  73 74 04 5f  74 63 70 05  6c 6f 63 61    lecast._tcp.loca
+0060: 6c 00 00 0c  00 01 09 5f  36 37 34 41  30 32 34 33    l......_674A0243
+0070: 04 5f 73 75  62 c0 0c 00  0c 00 01 09  5f 38 45 36    ._sub......._8E6
+0080: 43 38 36 36  44 c0 32 00  0c 00 01*                   C866D.2....     
+
+
+2026-08-25 10:28:38 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102826.pcap
+2026-08-25 10:28:54 INFO  cic.cs.unb.ca.ifm.Cmd    You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102843.pcap
+2026-08-25 10:28:54 INFO  cic.cs.unb.ca.ifm.Cmd    Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-08-25 10:28:54 INFO  cic.cs.unb.ca.ifm.Cmd    CICFlowMeter received 1 pcap file
+2026-08-25 10:28:55 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    null
+********************************************************************************
+0000:*34 e1 2d 1f  5a 9a 7c 99  2e 9d 84 10  08 06 00 01*   4.-Z.|.........
+0010: 08 00 06 04  00 01 7c 99  2e 9d 84 10  c0 a8 00 01    ......|.........
+0020: 00 00 00 00  00 00 c0 a8  00 c7*                      ..........      
+
+
+2026-08-25 10:28:55 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Invalid [0,48,48) range.
+JMemory: JMemory@21a60bd7cb2class org.jnetpcap.protocol.network.Ip4: size=16 bytes
+JMemory: owner=nio.JMemoryPool$Block.class(size=32768/offset=15394)
+********************************************************************************
+0000:*7c 99 2e 9d  84 10 34 e1  2d 1f 5a 9a  08 06 00 01    |.....4.-Z.....
+0010: 08 00 06 04  00 02 34 e1  2d 1f 5a 9a  c0 a8 00 c7    ......4.-Z.....
+0020: 7c 99 2e 9d  84 10 c0 a8  00 01                       |.........      
+
+
+2026-08-25 10:28:55 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 16 flow
+2026-08-25 10:28:55 DEBUG cic.cs.unb.ca.jnetpcap.PacketReader    Read All packets on C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102843.pcap

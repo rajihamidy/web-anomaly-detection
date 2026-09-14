@@ -1,0 +1,26 @@
+{
+    "evaluation_type": "Independent 20% stratified test set",
+    "dataset": "CIC-IDS-2017",
+    "test_size": 0.2,
+    "random_state": 42,
+    "test_rows": 514528,
+    "accuracy": 0.9988474874059332,
+    "precision": 0.99454887877689,
+    "recall": 0.9985084793535961,
+    "f1_score": 0.9965247458024438,
+    "roc_auc": 0.9999323009826319,
+    "confusion_matrix": [
+        [
+            428914,
+            466
+        ],
+        [
+            127,
+            85021
+        ]
+    ],
+    "class_mapping": {
+        "0": "NORMAL/BENIGN",
+        "1": "ATTACK"
+    }
+}
