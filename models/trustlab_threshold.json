@@ -1,0 +1,41 @@
+{
+  "threshold": 0.587177118408205,
+  "selection_method": "Maximum F1 on validation set",
+  "validation_best_f1": 0.9899161506000986,
+  "test_metrics_at_threshold_0.50": {
+    "accuracy": 0.9913521386388722,
+    "precision": 0.9836763469725318,
+    "recall": 0.9956635103609167,
+    "f1": 0.9896336306844532,
+    "roc_auc": 0.9997539482202655,
+    "average_precision": 0.9996444633195458,
+    "confusion_matrix": [
+      [
+        50846,
+        602
+      ],
+      [
+        158,
+        36277
+      ]
+    ]
+  },
+  "test_metrics_at_tuned_threshold": {
+    "accuracy": 0.9917959104718774,
+    "precision": 0.9882964178288214,
+    "recall": 0.9919582818718266,
+    "f1": 0.9901239641120472,
+    "roc_auc": 0.9997539482202655,
+    "average_precision": 0.9996444633195458,
+    "confusion_matrix": [
+      [
+        51020,
+        428
+      ],
+      [
+        293,
+        36142
+      ]
+    ]
+  }
+}
