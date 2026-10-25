@@ -1,1566 +1,419 @@
-/* =========================================================
-   REAL-TIME CYBERSECURITY SOC DASHBOARD
-   MASTER'S PROJECT
-========================================================= */
-
 "use strict";
 
+const API_URL = "/api/trustlab/detections";
+const REFRESH_INTERVAL = 5000;
 
-/* =========================================================
-   GLOBALS
-========================================================= */
+let activityChart = null;
+let classificationChart = null;
+let allDetections = [];
+let refreshInProgress = false;
 
-let trafficChart = null;
-let dashboardRequest = null;
+const $ = (id) => document.getElementById(id);
 
-
-/* =========================================================
-   DOM HELPER
-========================================================= */
-
-function el(id) {
-
-    return document.getElementById(id);
-
+function escapeHTML(value) {
+  return String(value ?? "—").replace(/[&<>"']/g, (char) => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;",
+    '"': "&quot;", "'": "&#39;"
+  })[char]);
 }
 
+function numberFormat(value) {
+  const number = Number(value);
+  return Number.isFinite(number)
+    ? new Intl.NumberFormat().format(number)
+    : "—";
+}
 
-function setText(id, value) {
+function isAttack(row) {
+  const label = String(row.detection ?? row.prediction ?? "").toUpperCase();
+  if (label.includes("ATTACK") || label.includes("MALICIOUS")) return true;
+  if (label.includes("NORMAL") || label.includes("BENIGN")) return false;
+  return String(row.prediction) === "1";
+}
 
-    const element = el(id);
+function classification(row) {
+  return isAttack(row) ? "Malicious" : "Normal";
+}
 
-    if (element) {
-        element.textContent = value;
+function timestamp(row) {
+  const raw = row.detection_time ?? row.timestamp ?? row.time;
+  if (!raw) return "—";
+
+  const date = new Date(raw);
+  return Number.isNaN(date.getTime())
+    ? String(raw)
+    : date.toLocaleString();
+}
+
+function riskValue(row) {
+  let value = Number(row.attack_probability ?? row.risk_score);
+  if (!Number.isFinite(value)) return null;
+
+  // Display probability as a percentage if stored from 0 to 1.
+  if (value >= 0 && value <= 1) value *= 100;
+  return Math.max(0, Math.min(value, 100));
+}
+
+function riskHTML(row) {
+  const value = riskValue(row);
+  if (value === null) return '<span class="risk">—</span>';
+
+  const cls = value >= 50 ? "high" : "low";
+  return `<span class="risk ${cls}">${value.toFixed(1)}%</span>`;
+}
+
+function resultBadge(row) {
+  const attack = isAttack(row);
+  return `<span class="badge ${attack ? "attack" : "normal"}">${attack ? "MALICIOUS" : "NORMAL"}</span>`;
+}
+
+function ipAddress(row, prefix) {
+  const value = row[`${prefix}_ip`] ?? row[`${prefix}Ip`];
+  const port = row[`${prefix}_port`] ?? row[`${prefix}Port`];
+  if (value == null || value === "") return "—";
+  return port != null && port !== "" ? `${value}:${port}` : String(value);
+}
+
+function protocolName(row) {
+  const value = row.protocol;
+  if (value == null || value === "") return "—";
+  const numeric = Number(value);
+  const names = { 1: "ICMP", 6: "TCP", 17: "UDP" };
+  return Number.isFinite(numeric) && names[numeric]
+    ? names[numeric]
+    : String(value).toUpperCase();
+}
+
+function renderTable(rows, elementId, emptyMessage) {
+  const target = $(elementId);
+  if (!target) return;
+
+  if (!rows.length) {
+    target.innerHTML = `<tr><td colspan="6" class="empty-state">${escapeHTML(emptyMessage)}</td></tr>`;
+    return;
+  }
+
+  target.innerHTML = rows.map(row => `
+    <tr>
+      <td>${escapeHTML(timestamp(row))}</td>
+      <td>${escapeHTML(ipAddress(row, "src"))}</td>
+      <td>${escapeHTML(ipAddress(row, "dst"))}</td>
+      <td>${escapeHTML(protocolName(row))}</td>
+      <td>${riskHTML(row)}</td>
+      <td>${resultBadge(row)}</td>
+    </tr>
+  `).join("");
+}
+
+function renderRecords() {
+  const query = ($("detectionSearch")?.value || "").trim().toLowerCase();
+  const filter = $("classificationFilter")?.value || "all";
+
+  const filtered = allDetections.filter(row => {
+    const attack = isAttack(row);
+    if (filter === "attack" && !attack) return false;
+    if (filter === "normal" && attack) return false;
+
+    const searchable = [
+      timestamp(row), row.src_ip, row.dst_ip,
+      row.src_port, row.dst_port, protocolName(row),
+      row.detection, row.prediction, row.source_flow_file
+    ].join(" ").toLowerCase();
+
+    return !query || searchable.includes(query);
+  });
+
+  renderTable(filtered, "detectionsTable", "No records match the selected filters.");
+  $("recordCount").textContent = `Showing ${filtered.length} of ${allDetections.length} loaded records`;
+
+  const alerts = allDetections.filter(isAttack).slice(0, 10);
+  renderTable(alerts, "alertsTable", "No malicious detections are present in the loaded records.");
+  $("alertCount").textContent = `${alerts.length} shown`;
+}
+
+function renderCharts(summary) {
+  const total = Number(summary.total_detections ?? 0);
+  const attacks = Number(summary.attack_detections ?? 0);
+  const normal = Number(summary.normal_detections ?? Math.max(0, total - attacks));
+
+  if (window.Chart && $("classificationChart")) {
+    const data = [normal, attacks];
+    if (classificationChart) {
+      classificationChart.data.datasets[0].data = data;
+      classificationChart.update();
+    } else {
+      classificationChart = new Chart($("classificationChart"), {
+        type: "doughnut",
+        data: {
+          labels: ["Normal traffic", "Malicious traffic"],
+          datasets: [{
+            data,
+            backgroundColor: ["#229a70", "#d84d5b"],
+            borderColor: "#ffffff",
+            borderWidth: 4,
+            hoverOffset: 5
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          cutout: "72%",
+          plugins: {
+            legend: { display: false },
+            tooltip: {
+              callbacks: {
+                label: context => `${context.label}: ${numberFormat(context.raw)}`
+              }
+            }
+          }
+        }
+      });
     }
+  }
 
-}
+  // Build recent hourly counts from the loaded detection records.
+  const buckets = new Map();
+  const now = new Date();
+  for (let offset = 11; offset >= 0; offset--) {
+    const hour = new Date(now);
+    hour.setMinutes(0, 0, 0);
+    hour.setHours(hour.getHours() - offset);
+    buckets.set(hour.getTime(), { normal: 0, attack: 0 });
+  }
 
+  allDetections.forEach(row => {
+    const date = new Date(row.detection_time ?? row.timestamp ?? row.time);
+    if (Number.isNaN(date.getTime())) return;
+    date.setMinutes(0, 0, 0);
+    const bucket = buckets.get(date.getTime());
+    if (bucket) bucket[isAttack(row) ? "attack" : "normal"]++;
+  });
 
-/* =========================================================
-   NUMBER FORMAT
-========================================================= */
+  const labels = [...buckets.keys()].map(time =>
+    new Date(time).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })
+  );
+  const normalData = [...buckets.values()].map(item => item.normal);
+  const attackData = [...buckets.values()].map(item => item.attack);
 
-function number(value) {
-
-    return Number(value || 0)
-        .toLocaleString("en-NG");
-
-}
-
-
-/* =========================================================
-   CLOCK
-========================================================= */
-
-function updateClock() {
-
-    setText(
-        "clock",
-        new Date().toLocaleTimeString(
-            "en-NG",
+  if (window.Chart && $("activityChart")) {
+    if (activityChart) {
+      activityChart.data.labels = labels;
+      activityChart.data.datasets[0].data = normalData;
+      activityChart.data.datasets[1].data = attackData;
+      activityChart.update();
+    } else {
+      activityChart = new Chart($("activityChart"), {
+        type: "line",
+        data: {
+          labels,
+          datasets: [
             {
-                hour12: false
-            }
-        )
-    );
-
-}
-
-
-updateClock();
-
-setInterval(
-    updateClock,
-    1000
-);
-
-
-/* =========================================================
-   HTML ESCAPE
-========================================================= */
-
-function escapeHtml(value) {
-
-    const div =
-        document.createElement("div");
-
-    div.textContent =
-        value ?? "";
-
-    return div.innerHTML;
-
-}
-
-
-/* =========================================================
-   UPDATE KPI CARDS
-========================================================= */
-
-function updateKPI(summary) {
-
-    summary = summary || {};
-
-
-    const total =
-        Number(
-            summary.total_detections || 0
-        );
-
-
-    const normal =
-        Number(
-            summary.normal_detections || 0
-        );
-
-
-    const attacks =
-        Number(
-            summary.attack_detections || 0
-        );
-
-
-    const rate =
-        Number(
-            summary.attack_rate_percent || 0
-        );
-
-
-    const activeAlerts =
-        Number(
-            summary.active_alerts || 0
-        );
-
-
-    const totalAlerts =
-        Number(
-            summary.total_alerts || 0
-        );
-
-
-    setText(
-        "totalDetections",
-        number(total)
-    );
-
-
-    setText(
-        "normalDetections",
-        number(normal)
-    );
-
-
-    setText(
-        "attackDetections",
-        number(attacks)
-    );
-
-
-    setText(
-        "attackRate",
-        rate.toFixed(2) + "%"
-    );
-
-
-    setText(
-        "activeAlerts",
-        number(activeAlerts)
-    );
-
-
-    /* =====================================================
-       SECURITY OVERVIEW
-    ===================================================== */
-
-    setText(
-        "securityRate",
-        rate.toFixed(2) + "%"
-    );
-
-
-    setText(
-        "overviewNormal",
-        number(normal)
-    );
-
-
-    setText(
-        "overviewAttacks",
-        number(attacks)
-    );
-
-
-    setText(
-        "totalAlerts",
-        number(totalAlerts)
-    );
-
-
-    /* =====================================================
-       SECURITY RING
-    ===================================================== */
-
-    updateSecurityRing(rate);
-
-}
-
-
-/* =========================================================
-   SECURITY RING
-========================================================= */
-
-function updateSecurityRing(rate) {
-
-    const ring =
-        document.querySelector(
-            ".security-ring"
-        );
-
-
-    if (!ring) {
-        return;
-    }
-
-
-    const percentage =
-        Math.min(
-            Math.max(
-                Number(rate) || 0,
-                0
-            ),
-            100
-        );
-
-
-    const degrees =
-        percentage * 3.6;
-
-
-    ring.style.background =
-        `conic-gradient(
-            #ef4444 0deg ${degrees}deg,
-            #172033 ${degrees}deg 360deg
-        )`;
-
-}
-
-
-/* =========================================================
-   TRAFFIC CHART
-========================================================= */
-
-function updateTrafficChart(summary) {
-
-    summary = summary || {};
-
-
-    const normal =
-        Number(
-            summary.normal_detections || 0
-        );
-
-
-    const attacks =
-        Number(
-            summary.attack_detections || 0
-        );
-
-
-    const canvas =
-        el("trafficChart");
-
-
-    if (!canvas) {
-        return;
-    }
-
-
-    if (trafficChart) {
-
-        trafficChart.destroy();
-
-        trafficChart = null;
-
-    }
-
-
-    trafficChart =
-        new Chart(
-            canvas,
-            {
-
-                type: "bar",
-
-                data: {
-
-                    labels: [
-                        "Normal Traffic",
-                        "Attack Traffic"
-                    ],
-
-                    datasets: [
-
-                        {
-
-                            label:
-                                "Traffic Classification",
-
-                            data: [
-                                normal,
-                                attacks
-                            ],
-
-                            borderRadius: 7,
-
-                            borderSkipped: false,
-
-                            backgroundColor: [
-                                "rgba(34,197,94,.65)",
-                                "rgba(239,68,68,.75)"
-                            ],
-
-                            borderColor: [
-                                "#22c55e",
-                                "#ef4444"
-                            ],
-
-                            borderWidth: 1
-
-                        }
-
-                    ]
-
-                },
-
-
-                options: {
-
-                    responsive: true,
-
-                    maintainAspectRatio: false,
-
-                    animation: {
-                        duration: 500
-                    },
-
-                    plugins: {
-
-                        legend: {
-                            display: false
-                        },
-
-                        tooltip: {
-
-                            callbacks: {
-
-                                label:
-                                    function(context) {
-
-                                        return (
-                                            " " +
-                                            Number(
-                                                context.raw || 0
-                                            ).toLocaleString(
-                                                "en-NG"
-                                            ) +
-                                            " detections"
-                                        );
-
-                                    }
-
-                            }
-
-                        }
-
-                    },
-
-
-                    scales: {
-
-                        x: {
-
-                            grid: {
-                                display: false
-                            },
-
-                            ticks: {
-                                color: "#64748b"
-                            }
-
-                        },
-
-
-                        y: {
-
-                            beginAtZero: true,
-
-                            grid: {
-                                color:
-                                    "rgba(148,163,184,.07)"
-                            },
-
-                            ticks: {
-
-                                color: "#64748b",
-
-                                callback:
-                                    function(value) {
-
-                                        return Number(
-                                            value
-                                        ).toLocaleString(
-                                            "en-NG"
-                                        );
-
-                                    }
-
-                            }
-
-                        }
-
-                    }
-
-                }
-
-            }
-        );
-
-}
-
-
-/* =========================================================
-   PIPELINE STATUS NORMALIZATION
-========================================================= */
-
-function normalizeStatus(status) {
-
-    if (
-        status === null ||
-        status === undefined
-    ) {
-
-        return "UNKNOWN";
-
-    }
-
-
-    return String(status)
-        .trim()
-        .toUpperCase();
-
-}
-
-
-/* =========================================================
-   UPDATE PIPELINE HEALTH CARD
-========================================================= */
-
-function updateHealth(
-    statusId,
-    indicatorId,
-    status
-) {
-
-    const normalized =
-        normalizeStatus(status);
-
-
-    setText(
-        statusId,
-        normalized
-    );
-
-
-    const indicator =
-        el(indicatorId);
-
-
-    const statusElement =
-        el(statusId);
-
-
-    if (indicator) {
-
-        indicator.className = "";
-
-    }
-
-
-    if (statusElement) {
-
-        statusElement.classList.remove(
-            "status-running",
-            "status-error",
-            "status-offline"
-        );
-
-    }
-
-
-    /* =====================================================
-       ONLINE / RUNNING STATES
-    ===================================================== */
-
-    if (
-        normalized === "RUNNING" ||
-        normalized === "CONNECTED" ||
-        normalized === "ONLINE" ||
-        normalized === "ACTIVE"
-    ) {
-
-        if (indicator) {
-
-            indicator.classList.add(
-                "running"
-            );
-
-        }
-
-        if (statusElement) {
-
-            statusElement.classList.add(
-                "status-running"
-            );
-
-        }
-
-        return;
-
-    }
-
-
-    /* =====================================================
-       ERROR STATES
-    ===================================================== */
-
-    if (
-        normalized === "ERROR" ||
-        normalized === "FAILED" ||
-        normalized === "FAILURE"
-    ) {
-
-        if (indicator) {
-
-            indicator.classList.add(
-                "error"
-            );
-
-        }
-
-        if (statusElement) {
-
-            statusElement.classList.add(
-                "status-error"
-            );
-
-        }
-
-        return;
-
-    }
-
-
-    /* =====================================================
-       OFFLINE / STOPPED
-    ===================================================== */
-
-    if (indicator) {
-
-        indicator.classList.add(
-            "stopped"
-        );
-
-    }
-
-    if (statusElement) {
-
-        statusElement.classList.add(
-            "status-offline"
-        );
-
-    }
-
-}
-
-
-/* =========================================================
-   UPDATE PIPELINE FROM /api/dashboard
-========================================================= */
-
-function updatePipeline(pipeline) {
-
-    pipeline =
-        pipeline || {};
-
-
-    /* =====================================================
-       CAPTURE
-    ===================================================== */
-
-    updateHealth(
-        "captureStatus",
-        "captureIndicator",
-        pipeline.capture ||
-        "UNKNOWN"
-    );
-
-
-    /* =====================================================
-       FLOW EXTRACTION
-    ===================================================== */
-
-    updateHealth(
-        "flowStatus",
-        "flowIndicator",
-        pipeline.flow_extraction ||
-        "UNKNOWN"
-    );
-
-
-    /* =====================================================
-       ML DETECTION
-    ===================================================== */
-
-    updateHealth(
-        "mlStatus",
-        "mlIndicator",
-        pipeline.ml_detection ||
-        "UNKNOWN"
-    );
-
-
-    /* =====================================================
-       DATABASE
-    ===================================================== */
-
-    updateHealth(
-        "databaseStatus",
-        "databaseIndicator",
-        pipeline.database ||
-        "UNKNOWN"
-    );
-
-
-    /* =====================================================
-       SYSTEM
-    ===================================================== */
-
-    const systemStatus =
-        pipeline.system ||
-        "UNKNOWN";
-
-
-    setText(
-        "systemDatabase",
-        pipeline.database ||
-        "UNKNOWN"
-    );
-
-
-    /* =====================================================
-       LAST DETECTION
-    ===================================================== */
-
-    if (
-        pipeline.last_detection
-    ) {
-
-        setText(
-            "lastDetection",
-            formatTime(
-                pipeline.last_detection
-            )
-        );
-
-    }
-
-
-    /* =====================================================
-       LAST UPDATE
-    ===================================================== */
-
-    if (
-        pipeline.last_activity
-    ) {
-
-        setText(
-            "lastUpdate",
-            formatTime(
-                pipeline.last_activity
-            )
-        );
-
-    }
-
-
-    /* =====================================================
-       UPDATE LIVE PILL
-    ===================================================== */
-
-    updateLiveIndicator(
-        systemStatus
-    );
-
-}
-
-
-/* =========================================================
-   LIVE SYSTEM INDICATOR
-========================================================= */
-
-function updateLiveIndicator(status) {
-
-    const pill =
-        document.querySelector(
-            ".live-pill"
-        );
-
-
-    const pulse =
-        document.querySelector(
-            ".live-pulse"
-        );
-
-
-    if (!pill) {
-        return;
-    }
-
-
-    const normalized =
-        normalizeStatus(status);
-
-
-    if (
-        normalized === "ONLINE" ||
-        normalized === "RUNNING" ||
-        normalized === "ACTIVE"
-    ) {
-
-        pill.style.color =
-            "#4ade80";
-
-        pill.style.borderColor =
-            "rgba(34,197,94,.18)";
-
-        pill.style.background =
-            "rgba(34,197,94,.07)";
-
-
-        if (pulse) {
-
-            pulse.style.background =
-                "#22c55e";
-
-        }
-
-    }
-
-    else {
-
-        pill.style.color =
-            "#f59e0b";
-
-        pill.style.borderColor =
-            "rgba(245,158,11,.18)";
-
-        pill.style.background =
-            "rgba(245,158,11,.07)";
-
-
-        if (pulse) {
-
-            pulse.style.background =
-                "#f59e0b";
-
-        }
-
-    }
-
-}
-
-
-/* =========================================================
-   RECENT DETECTIONS
-========================================================= */
-
-function updateDetections(
-    detections
-) {
-
-    detections =
-        Array.isArray(detections)
-            ? detections
-            : [];
-
-
-    const table =
-        el("detectionsTable");
-
-
-    if (!table) {
-        return;
-    }
-
-
-    setText(
-        "detectionCount",
-        detections.length +
-        " EVENTS"
-    );
-
-
-    if (
-        detections.length === 0
-    ) {
-
-        table.innerHTML = `
-
-            <tr>
-
-                <td
-                    colspan="6"
-                    class="loading">
-
-                    No detection records available.
-
-                </td>
-
-            </tr>
-
-        `;
-
-
-        setText(
-            "lastDetection",
-            "No detection"
-        );
-
-
-        return;
-
-    }
-
-
-    table.innerHTML =
-        detections
-            .map(
-                item => {
-
-                    const prediction =
-                        item.prediction ??
-                        "-";
-
-
-                    const detection =
-                        item.detection ||
-                        "-";
-
-
-                    const source =
-                        item.source ||
-                        "-";
-
-
-                    const destination =
-                        item.destination ||
-                        "-";
-
-
-                    const timestamp =
-                        item.timestamp ||
-                        "-";
-
-
-                    const probability =
-                        formatProbability(
-                            item.probability
-                        );
-
-
-                    const attack =
-                        String(
-                            detection
-                        ).toUpperCase()
-                        === "ATTACK"
-                        ||
-                        String(
-                            prediction
-                        ) === "1";
-
-
-                    return `
-
-                        <tr>
-
-                            <td>
-                                ${escapeHtml(
-                                    formatTime(
-                                        timestamp
-                                    )
-                                )}
-                            </td>
-
-
-                            <td>
-                                ${escapeHtml(
-                                    source
-                                )}
-                            </td>
-
-
-                            <td>
-                                ${escapeHtml(
-                                    destination
-                                )}
-                            </td>
-
-
-                            <td>
-
-                                <span class="
-                                    badge
-                                    ${
-                                        attack
-                                            ? "attack"
-                                            : "normal"
-                                    }
-                                ">
-
-                                    ${
-                                        attack
-                                            ? "1"
-                                            : "0"
-                                    }
-
-                                </span>
-
-                            </td>
-
-
-                            <td>
-
-                                <span class="
-                                    badge
-                                    ${
-                                        attack
-                                            ? "attack"
-                                            : "normal"
-                                    }
-                                ">
-
-                                    ${escapeHtml(
-                                        String(
-                                            detection
-                                        ).toUpperCase()
-                                    )}
-
-                                </span>
-
-                            </td>
-
-
-                            <td class="probability">
-
-                                ${probability}
-
-                            </td>
-
-                        </tr>
-
-                    `;
-
-                }
-            )
-            .join("");
-
-
-    setText(
-        "lastDetection",
-        formatTime(
-            detections[0].timestamp
-        )
-    );
-
-}
-
-
-
-/* =========================================================
-   SECURITY ALERTS
-========================================================= */
-
-function updateAlerts(alerts) {
-
-    alerts = Array.isArray(alerts) ? alerts : [];
-
-    const table = el("alertsTable");
-    if (!table) {
-        return;
-    }
-
-    setText("alertCount", alerts.length + " ALERTS");
-
-    if (alerts.length === 0) {
-        table.innerHTML = `
-            <tr>
-                <td colspan="5" class="loading">
-                    No active security alerts.
-                </td>
-            </tr>
-        `;
-        return;
-    }
-
-    table.innerHTML = alerts.map(item => {
-
-        const source =
-            item.source || item.src_ip || "-";
-
-        const destination =
-            item.destination || item.dst_ip || "-";
-
-        const timestamp =
-            item.timestamp || item.created_at || "-";
-
-        const probability =
-            formatProbability(
-                item.probability ?? item.confidence
-            );
-
-        return `
-            <tr>
-                <td>${escapeHtml(formatTime(timestamp))}</td>
-                <td>${escapeHtml(source)}</td>
-                <td>${escapeHtml(destination)}</td>
-                <td class="probability">${escapeHtml(probability)}</td>
-                <td><span class="badge attack">ATTACK</span></td>
-            </tr>
-        `;
-
-    }).join("");
-}
-
-
-/* =========================================================
-   PROBABILITY FORMATTER
-========================================================= */
-
-function formatProbability(
-    value
-) {
-
-    if (
-        value === null ||
-        value === undefined ||
-        value === ""
-    ) {
-
-        return "-";
-
-    }
-
-
-    let numberValue =
-        Number(value);
-
-
-    if (
-        Number.isNaN(
-            numberValue
-        )
-    ) {
-
-        return "-";
-
-    }
-
-
-    /*
-       Backend returns probability as
-       decimal between 0 and 1.
-
-       Example:
-       0.035 -> 3.50%
-    */
-
-    if (
-        numberValue <= 1
-    ) {
-
-        numberValue *= 100;
-
-    }
-
-
-    return numberValue.toFixed(2) + "%";
-
-}
-
-
-/* =========================================================
-   TIME FORMATTER
-========================================================= */
-
-function formatTime(
-    value
-) {
-
-    if (!value) {
-
-        return "-";
-
-    }
-
-
-    /*
-       Backend timestamp format:
-
-       2026-08-21 16:57:35
-
-       JavaScript may not parse this
-       consistently in every browser.
-
-       Convert it to:
-
-       2026-08-21T16:57:35
-    */
-
-    let normalized =
-        String(value);
-
-
-    if (
-        /^\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}$/
-            .test(normalized)
-    ) {
-
-        normalized =
-            normalized.replace(
-                " ",
-                "T"
-            );
-
-    }
-
-
-    const date =
-        new Date(normalized);
-
-
-    if (
-        !Number.isNaN(
-            date.getTime()
-        )
-    ) {
-
-        return date.toLocaleTimeString(
-            "en-NG",
-            {
-                hour12: false
-            }
-        );
-
-    }
-
-
-    /*
-       If parsing fails, show
-       backend value instead.
-    */
-
-    return String(value);
-
-}
-
-
-/* =========================================================
-   LOAD DASHBOARD
-========================================================= */
-
-async function loadDashboard() {
-
-    /*
-       Prevent overlapping requests
-       when the 5-second timer and
-       manual refresh happen together.
-    */
-
-    if (dashboardRequest) {
-
-        return;
-
-    }
-
-
-    try {
-
-        dashboardRequest =
-            fetch(
-                "/api/dashboard",
-                {
-                    method: "GET",
-                    cache: "no-store",
-                    headers: {
-                        "Accept":
-                            "application/json"
-                    }
-                }
-            );
-
-
-        const response =
-            await dashboardRequest;
-
-
-        if (!response.ok) {
-
-            throw new Error(
-                `Dashboard API returned ${response.status}`
-            );
-
-        }
-
-
-        const data =
-            await response.json();
-
-
-        if (data.error) {
-
-            throw new Error(
-                data.message ||
-                "Dashboard API error"
-            );
-
-        }
-
-
-        /* =================================================
-           UPDATE SUMMARY
-        ================================================= */
-
-        updateKPI(
-            data.summary
-        );
-
-
-        /* =================================================
-           UPDATE CHART
-        ================================================= */
-
-        updateTrafficChart(
-            data.summary
-        );
-
-
-        /* =================================================
-           UPDATE PIPELINE
-        ================================================= */
-
-        updatePipeline(
-            data.pipeline
-        );
-
-
-        /* =================================================
-           UPDATE LAST DETECTION
-        ================================================= */
-
-        if (
-            data.last_detection
-        ) {
-
-            setText(
-                "lastDetection",
-                formatTime(
-                    data.last_detection.timestamp
-                )
-            );
-
-        }
-
-
-        /* =================================================
-           UPDATE DETECTIONS TABLE
-        ================================================= */
-
-        updateDetections(
-            data.recent_detections ||
-            []
-        );
-
-
-        updateAlerts(
-            data.alerts ||
-            []
-        );
-
-
-        /* =================================================
-           DATABASE SYSTEM STATUS
-        ================================================= */
-
-        if (
-            data.pipeline &&
-            data.pipeline.database
-        ) {
-
-            setText(
-                "systemDatabase",
-                data.pipeline.database
-            );
-
-        }
-
-
-        /* =================================================
-           LAST UPDATE
-        ================================================= */
-
-        setText(
-            "lastUpdate",
-            new Date()
-                .toLocaleTimeString(
-                    "en-NG",
-                    {
-                        hour12: false
-                    }
-                )
-        );
-
-
-        console.log(
-            "Dashboard updated:",
-            data
-        );
-
-    }
-
-
-    catch (error) {
-
-        console.error(
-            "Dashboard error:",
-            error
-        );
-
-
-        /*
-           Do not destroy existing
-           dashboard values if the API
-           temporarily fails.
-        */
-
-        setText(
-            "lastUpdate",
-            "API ERROR"
-        );
-
-    }
-
-
-    finally {
-
-        dashboardRequest =
-            null;
-
-    }
-
-}
-
-
-/* =========================================================
-   REFRESH BUTTON
-========================================================= */
-
-const refreshButton =
-    el("refreshButton");
-
-
-if (refreshButton) {
-
-    refreshButton.addEventListener(
-        "click",
-        async function() {
-
-            if (
-                dashboardRequest
-            ) {
-
-                return;
-
-            }
-
-
-            refreshButton.disabled =
-                true;
-
-
-            refreshButton.innerHTML =
-                "<span>↻</span> Updating...";
-
-
-            await loadDashboard();
-
-
-            setTimeout(
-                () => {
-
-                    refreshButton.disabled =
-                        false;
-
-                    refreshButton.innerHTML =
-                        "<span>↻</span> Refresh";
-
-                },
-                500
-            );
-
-        }
-    );
-
-}
-
-
-/* =========================================================
-   SIDEBAR NAVIGATION
-========================================================= */
-
-const navLinks =
-    document.querySelectorAll(
-        ".nav-link"
-    );
-
-
-navLinks.forEach(
-    link => {
-
-        link.addEventListener(
-            "click",
-            function() {
-
-                navLinks.forEach(
-                    item => {
-
-                        item.classList.remove(
-                            "active"
-                        );
-
-                    }
-                );
-
-
-                this.classList.add(
-                    "active"
-                );
-
-            }
-        );
-
-    }
-);
-
-
-/* =========================================================
-   ACTIVE SECTION DETECTION
-========================================================= */
-
-const sections =
-    document.querySelectorAll(
-        "main section[id]"
-    );
-
-
-if (
-    "IntersectionObserver"
-    in window
-) {
-
-    const sectionObserver =
-        new IntersectionObserver(
-            entries => {
-
-                entries.forEach(
-                    entry => {
-
-                        if (
-                            !entry.isIntersecting
-                        ) {
-
-                            return;
-
-                        }
-
-
-                        const id =
-                            entry.target.id;
-
-
-                        navLinks.forEach(
-                            link => {
-
-                                const target =
-                                    link.getAttribute(
-                                        "href"
-                                    );
-
-
-                                link.classList.toggle(
-                                    "active",
-                                    target ===
-                                    "#" + id
-                                );
-
-                            }
-                        );
-
-                    }
-                );
-
+              label: "Normal",
+              data: normalData,
+              borderColor: "#229a70",
+              backgroundColor: "rgba(34,154,112,.08)",
+              fill: true,
+              tension: .35,
+              pointRadius: 2
             },
             {
-                root: null,
-
-                rootMargin:
-                    "-20% 0px -65% 0px",
-
-                threshold: 0
+              label: "Malicious",
+              data: attackData,
+              borderColor: "#d84d5b",
+              backgroundColor: "rgba(216,77,91,.07)",
+              fill: true,
+              tension: .35,
+              pointRadius: 3
             }
-        );
-
-
-    sections.forEach(
-        section => {
-
-            sectionObserver.observe(
-                section
-            );
-
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          interaction: { intersect: false, mode: "index" },
+          plugins: {
+            legend: {
+              position: "bottom",
+              labels: { usePointStyle: true, boxWidth: 7, padding: 18 }
+            }
+          },
+          scales: {
+            x: { grid: { display: false }, ticks: { maxTicksLimit: 6, color: "#8792a3" } },
+            y: {
+              beginAtZero: true,
+              ticks: { precision: 0, color: "#8792a3" },
+              grid: { color: "#edf0f5" }
+            }
+          }
         }
-    );
-
+      });
+    }
+  }
 }
 
+function setStageStatus(elementId, value) {
+  const element = $(elementId);
+  if (!element) return;
 
-/* =========================================================
-   INITIAL LOAD
-========================================================= */
+  const raw = String(value ?? "UNKNOWN").toUpperCase();
+  let state = "warning";
+  let label = raw.replaceAll("_", " ");
 
-document.addEventListener(
-    "DOMContentLoaded",
-    function() {
+  if (["RUNNING", "CONNECTED", "ONLINE", "OK", "HEALTHY"].includes(raw)) {
+    state = "online";
+    label = "RUNNING";
+  } else if (["STOPPED", "DISCONNECTED", "OFFLINE"].includes(raw)) {
+    state = "offline";
+    label = "STOPPED";
+  } else if (["ERROR", "FAILED", "FAILURE"].includes(raw)) {
+    state = "error";
+    label = "ERROR";
+  } else if (["IDLE", "WAITING"].includes(raw)) {
+    state = "warning";
+    label = raw;
+  }
 
-        loadDashboard();
+  element.className = `stage-status ${state}`;
+  element.textContent = label;
+}
 
+function renderPipeline(status) {
+  const data = status || {};
+  setStageStatus("captureStatus", data.capture ?? data.capture_status ?? data.capture_engine);
+  setStageStatus("flowStatus", data.flow_extraction ?? data.flow_status ?? data.flow_engine);
+  setStageStatus("detectionStatus", data.detection ?? data.ml_detection ?? data.detection_status);
+  setStageStatus("databaseStatus", data.database ?? data.database_status);
+
+  const values = [
+    data.capture ?? data.capture_status ?? data.capture_engine,
+    data.flow_extraction ?? data.flow_status ?? data.flow_engine,
+    data.detection ?? data.ml_detection ?? data.detection_status,
+    data.database ?? data.database_status
+  ].map(value => String(value ?? "").toUpperCase());
+
+  const good = values.filter(value =>
+    ["RUNNING", "CONNECTED", "ONLINE", "OK", "HEALTHY"].includes(value)
+  ).length;
+
+  $("monitoringStatus").textContent =
+    good === 4 ? "All systems operational" :
+    good > 0 ? "Partial service availability" : "Status unavailable";
+
+  const dot = document.querySelector(".live-indicator .status-dot");
+  if (dot) {
+    dot.className = `status-dot ${good === 4 ? "online" : good === 0 ? "offline" : ""}`;
+  }
+}
+
+async function loadDashboard() {
+  if (refreshInProgress) return;
+  refreshInProgress = true;
+  $("refreshButton").disabled = true;
+
+  try {
+    const response = await fetch(API_URL, { cache: "no-store" });
+    if (!response.ok) throw new Error(`Detection API returned HTTP ${response.status}`);
+
+    const payload = await response.json();
+    const summary = payload.summary || {};
+    allDetections = Array.isArray(payload.detections) ? payload.detections : [];
+
+    const total = Number(summary.total_detections ?? 0);
+    const attacks = Number(summary.attack_detections ?? 0);
+    const normal = Number(summary.normal_detections ?? Math.max(0, total - attacks));
+    const rate = total > 0 ? attacks / total * 100 : 0;
+
+    $("totalDetections").textContent = numberFormat(total);
+    $("attackDetections").textContent = numberFormat(attacks);
+    $("normalDetections").textContent = numberFormat(normal);
+    $("attackRate").textContent = `${rate.toFixed(2)}%`;
+
+    renderRecords();
+    renderCharts(summary);
+    renderPipeline(payload.pipeline_status || {});
+    $("lastUpdated").textContent = new Date().toLocaleTimeString();
+
+  } catch (error) {
+    console.error("Dashboard refresh failed:", error);
+    $("monitoringStatus").textContent = "Data connection error";
+    const dot = document.querySelector(".live-indicator .status-dot");
+    if (dot) dot.className = "status-dot offline";
+    setStageStatus("databaseStatus", "ERROR");
+    $("lastUpdated").textContent = "Connection failed";
+  } finally {
+    refreshInProgress = false;
+    $("refreshButton").disabled = false;
+  }
+}
+
+$("refreshButton")?.addEventListener("click", loadDashboard);
+$("detectionSearch")?.addEventListener("input", renderRecords);
+$("classificationFilter")?.addEventListener("change", renderRecords);
+
+
+async function loadCaptureStatus() {
+  try {
+    const response = await fetch("/api/capture/status", {
+      cache: "no-store"
+    });
+    if (!response.ok) throw new Error("Could not read capture status");
+
+    const payload = await response.json();
+    const control = payload.capture_control || {};
+
+    $("startCaptureButton").disabled = Boolean(control.active);
+    $("stopCaptureButton").disabled = !control.running;
+
+    if (payload.pipeline) renderPipeline(payload.pipeline);
+  } catch (error) {
+    console.error("Capture status refresh failed:", error);
+  }
+}
+
+async function controlCapture(action) {
+  const message = $("captureMessage");
+  const startButton = $("startCaptureButton");
+  const stopButton = $("stopCaptureButton");
+
+  startButton.disabled = true;
+  stopButton.disabled = true;
+  message.textContent = action === "start"
+    ? "Starting capture…"
+    : "Stopping capture…";
+
+  try {
+    const response = await fetch(`/api/capture/${action}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" }
+    });
+
+    const payload = await response.json();
+    message.textContent = payload.message ||
+      (payload.success ? "Request completed." : "Request failed.");
+
+    if (!response.ok || !payload.success) {
+      throw new Error(payload.message || `HTTP ${response.status}`);
     }
-);
 
+    await loadCaptureStatus();
+    await loadDashboard();
+  } catch (error) {
+    message.textContent = `Capture control error: ${error.message}`;
+    console.error("Capture control failed:", error);
+    await loadCaptureStatus();
+  }
+}
 
-/* =========================================================
-   REAL-TIME REFRESH
-========================================================= */
+$("startCaptureButton")?.addEventListener("click", () => {
+  controlCapture("start");
+});
 
-setInterval(
-    loadDashboard,
-    5000
-);
+$("stopCaptureButton")?.addEventListener("click", () => {
+  controlCapture("stop");
+});
+
+loadDashboard();
+loadCaptureStatus();
+
+setInterval(loadDashboard, REFRESH_INTERVAL);
+setInterval(loadCaptureStatus, REFRESH_INTERVAL);

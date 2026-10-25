@@ -1,26 +1,22 @@
 {
-    "evaluation_type": "Independent 20% stratified test set",
-    "dataset": "CIC-IDS-2017",
-    "test_size": 0.2,
-    "random_state": 42,
-    "test_rows": 514528,
-    "accuracy": 0.9988474874059332,
-    "precision": 0.99454887877689,
-    "recall": 0.9985084793535961,
-    "f1_score": 0.9965247458024438,
-    "roc_auc": 0.9999323009826319,
-    "confusion_matrix": [
-        [
-            428914,
-            466
-        ],
-        [
-            127,
-            85021
-        ]
+  "dataset": "CIC-IDS-2017",
+  "evaluation_type": "Held-out test partition",
+  "rows_evaluated": 200000,
+  "threshold": 0.34,
+  "threshold_source": "CIC-IDS-2017 validation partition",
+  "accuracy": 0.9989,
+  "precision": 0.9951802873753652,
+  "recall": 0.9981871468713176,
+  "f1_score": 0.996681449301596,
+  "roc_auc": 0.9999241282828347,
+  "confusion_matrix": [
+    [
+      166743,
+      160
     ],
-    "class_mapping": {
-        "0": "NORMAL/BENIGN",
-        "1": "ATTACK"
-    }
+    [
+      60,
+      33037
+    ]
+  ]
 }

@@ -1,9 +1,9 @@
 {
-    "threshold": 0.13,
-    "selection_metric": "F1",
-    "dataset_used_for_selection": "CIC-IDS-2018",
-    "precision": 0.9936408239280302,
-    "recall": 0.9999894999068116,
-    "f1_score": 0.996805053301445,
-    "accuracy": 0.9976711250983478
+  "threshold": 0.34,
+  "selection_metric": "F1",
+  "dataset_used_for_selection": "CIC-IDS-2017 validation partition",
+  "precision": 0.9955979014653561,
+  "recall": 0.997643362136685,
+  "f1_score": 0.9966195822769528,
+  "accuracy": 0.99888
 }

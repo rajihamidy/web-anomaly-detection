@@ -1,13 +1,13 @@
 {
-  "system": "RUNNING",
-  "capture": "RUNNING",
-  "flow_extraction": "WAITING",
+  "system": "STOPPED",
+  "capture": "STOPPED",
+  "flow_extraction": "STOPPED",
   "ml_detection": "WAITING",
   "database": "CONNECTED",
   "cycle": 0,
-  "last_activity": "2026-08-25 10:29:00",
-  "last_capture": "C:\\Users\\PC\\Desktop\\Monday\\web-anomaly-detection\\captures\\live_capture_20260825_102900.pcap",
-  "last_flow": null,
-  "last_detection": null,
+  "last_activity": "2026-10-25 13:10:15",
+  "last_capture": "C:\\Users\\PC\\Desktop\\Monday\\web-anomaly-detection\\captures\\trustlab_live_20261025_130959.pcap",
+  "last_flow": "C:\\Users\\PC\\Desktop\\Monday\\web-anomaly-detection\\flows\\trustlab_live_20261025_130925.pcap_Flow.csv",
+  "last_detection": "2026-10-25 13:10:09",
   "last_error": null
 }

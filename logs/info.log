@@ -2117,3 +2117,302 @@
 2026-08-25 10:28:54 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20260825_102843.pcap
 2026-08-25 10:28:54 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
 2026-08-25 10:28:54 - CICFlowMeter received 1 pcap file
+2026-10-24 14:44:39 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261024_144422.pcap
+2026-10-24 14:44:39 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-24 14:44:39 - CICFlowMeter received 1 pcap file
+2026-10-24 14:44:40 - Forward flow closed due to FIN Flag
+2026-10-24 14:45:02 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261024_144445.pcap
+2026-10-24 14:45:02 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-24 14:45:02 - CICFlowMeter received 1 pcap file
+2026-10-24 14:45:03 - Forward flow closed due to FIN Flag
+2026-10-24 14:45:03 - Forward flow closed due to FIN Flag
+2026-10-24 14:45:25 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261024_144508.pcap
+2026-10-24 14:45:25 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-24 14:45:25 - CICFlowMeter received 1 pcap file
+2026-10-24 14:45:25 - Forward flow closed due to FIN Flag
+2026-10-24 14:45:25 - Forward flow closed due to FIN Flag
+2026-10-24 14:45:48 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261024_144531.pcap
+2026-10-24 14:45:48 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-24 14:45:48 - CICFlowMeter received 1 pcap file
+2026-10-24 14:45:48 - Forward flow closed due to FIN Flag
+2026-10-24 14:45:49 - Forward flow closed due to FIN Flag
+2026-10-24 14:46:11 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261024_144554.pcap
+2026-10-24 14:46:11 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-24 14:46:11 - CICFlowMeter received 1 pcap file
+2026-10-24 14:46:11 - Forward flow closed due to FIN Flag
+2026-10-24 14:46:12 - Forward flow closed due to FIN Flag
+2026-10-24 14:46:34 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261024_144617.pcap
+2026-10-24 14:46:34 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-24 14:46:34 - CICFlowMeter received 1 pcap file
+2026-10-24 14:46:34 - Forward flow closed due to FIN Flag
+2026-10-24 14:46:57 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261024_144640.pcap
+2026-10-24 14:46:57 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-24 14:46:57 - CICFlowMeter received 1 pcap file
+2026-10-24 14:46:58 - Forward flow closed due to FIN Flag
+2026-10-24 14:46:58 - Forward flow closed due to FIN Flag
+2026-10-24 14:47:20 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261024_144703.pcap
+2026-10-24 14:47:20 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-24 14:47:20 - CICFlowMeter received 1 pcap file
+2026-10-24 14:47:20 - Forward flow closed due to FIN Flag
+2026-10-24 15:41:14 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261024_154058.pcap
+2026-10-24 15:41:14 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-24 15:41:15 - CICFlowMeter received 1 pcap file
+2026-10-24 15:41:15 - Forward flow closed due to FIN Flag
+2026-10-24 15:41:38 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261024_154122.pcap
+2026-10-24 15:41:38 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-24 15:41:38 - CICFlowMeter received 1 pcap file
+2026-10-24 15:41:38 - Forward flow closed due to FIN Flag
+2026-10-24 15:42:00 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261024_154144.pcap
+2026-10-24 15:42:00 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-24 15:42:01 - CICFlowMeter received 1 pcap file
+2026-10-24 15:42:01 - Forward flow closed due to FIN Flag
+2026-10-24 15:42:23 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261024_154206.pcap
+2026-10-24 15:42:23 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-24 15:42:23 - CICFlowMeter received 1 pcap file
+2026-10-24 15:42:23 - Forward flow closed due to FIN Flag
+2026-10-24 15:42:23 - Forward flow closed due to FIN Flag
+2026-10-24 15:42:46 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261024_154229.pcap
+2026-10-24 15:42:46 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-24 15:42:46 - CICFlowMeter received 1 pcap file
+2026-10-24 15:42:46 - Forward flow closed due to FIN Flag
+2026-10-24 15:43:08 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261024_154251.pcap
+2026-10-24 15:43:08 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-24 15:43:08 - CICFlowMeter received 1 pcap file
+2026-10-24 15:43:30 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261024_154314.pcap
+2026-10-24 15:43:30 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-24 15:43:30 - CICFlowMeter received 1 pcap file
+2026-10-24 15:43:30 - Forward flow closed due to FIN Flag
+2026-10-24 15:43:53 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261024_154336.pcap
+2026-10-24 15:43:53 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-24 15:43:53 - CICFlowMeter received 1 pcap file
+2026-10-24 15:44:15 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261024_154359.pcap
+2026-10-24 15:44:15 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-24 15:44:15 - CICFlowMeter received 1 pcap file
+2026-10-24 15:44:15 - Forward flow closed due to FIN Flag
+2026-10-24 15:44:37 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261024_154421.pcap
+2026-10-24 15:44:37 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-24 15:44:37 - CICFlowMeter received 1 pcap file
+2026-10-24 15:44:38 - Forward flow closed due to FIN Flag
+2026-10-24 15:44:38 - Forward flow closed due to FIN Flag
+2026-10-24 15:44:38 - Forward flow closed due to FIN Flag
+2026-10-24 15:45:00 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261024_154443.pcap
+2026-10-24 15:45:00 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-24 15:45:00 - CICFlowMeter received 1 pcap file
+2026-10-24 15:45:22 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261024_154506.pcap
+2026-10-24 15:45:22 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-24 15:45:22 - CICFlowMeter received 1 pcap file
+2026-10-24 15:45:44 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261024_154528.pcap
+2026-10-24 15:45:44 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-24 15:45:44 - CICFlowMeter received 1 pcap file
+2026-10-24 15:45:45 - Forward flow closed due to FIN Flag
+2026-10-24 15:46:07 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261024_154550.pcap
+2026-10-24 15:46:07 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-24 15:46:07 - CICFlowMeter received 1 pcap file
+2026-10-24 15:46:07 - Forward flow closed due to FIN Flag
+2026-10-24 15:46:07 - Forward flow closed due to FIN Flag
+2026-10-24 15:46:29 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261024_154613.pcap
+2026-10-24 15:46:29 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-24 15:46:29 - CICFlowMeter received 1 pcap file
+2026-10-24 15:46:29 - Forward flow closed due to FIN Flag
+2026-10-24 15:46:52 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261024_154636.pcap
+2026-10-24 15:46:52 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-24 15:46:52 - CICFlowMeter received 1 pcap file
+2026-10-24 15:47:15 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261024_154658.pcap
+2026-10-24 15:47:15 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-24 15:47:15 - CICFlowMeter received 1 pcap file
+2026-10-24 15:47:37 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261024_154720.pcap
+2026-10-24 15:47:37 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-24 15:47:37 - CICFlowMeter received 1 pcap file
+2026-10-24 15:47:38 - Forward flow closed due to FIN Flag
+2026-10-24 15:47:38 - Forward flow closed due to FIN Flag
+2026-10-24 15:48:00 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261024_154744.pcap
+2026-10-24 15:48:00 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-24 15:48:00 - CICFlowMeter received 1 pcap file
+2026-10-24 15:48:22 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261024_154806.pcap
+2026-10-24 15:48:22 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-24 15:48:23 - CICFlowMeter received 1 pcap file
+2026-10-24 15:48:45 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261024_154829.pcap
+2026-10-24 15:48:45 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-24 15:48:45 - CICFlowMeter received 1 pcap file
+2026-10-24 15:48:45 - Forward flow closed due to FIN Flag
+2026-10-24 15:49:08 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261024_154851.pcap
+2026-10-24 15:49:08 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-24 15:49:08 - CICFlowMeter received 1 pcap file
+2026-10-24 15:49:09 - Forward flow closed due to FIN Flag
+2026-10-24 15:51:27 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261024_155110.pcap
+2026-10-24 15:51:27 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-24 15:51:27 - CICFlowMeter received 1 pcap file
+2026-10-24 15:51:27 - Forward flow closed due to FIN Flag
+2026-10-24 15:51:27 - Forward flow closed due to FIN Flag
+2026-10-24 15:51:51 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261024_155135.pcap
+2026-10-24 15:51:51 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-24 15:51:51 - CICFlowMeter received 1 pcap file
+2026-10-24 16:16:03 - Please select pcap!
+2026-10-24 16:17:55 - You select: captures\trustlab_test.pcap
+2026-10-24 16:17:55 - Out folder: flows
+2026-10-24 16:17:55 - CICFlowMeter received 1 pcap file
+2026-10-24 16:17:55 - Forward flow closed due to FIN Flag
+2026-10-24 16:17:55 - Forward flow closed due to FIN Flag
+2026-10-24 16:17:55 - Forward flow closed due to FIN Flag
+2026-10-24 17:06:27 - The pcap file or folder does not exist! -> .\captures\dashboard_test.pcap
+2026-10-24 17:08:13 - You select: .\captures\trustlab_test.pcap
+2026-10-24 17:08:13 - Out folder: .\flows
+2026-10-24 17:08:13 - CICFlowMeter received 1 pcap file
+2026-10-24 17:08:14 - Forward flow closed due to FIN Flag
+2026-10-24 17:08:14 - Forward flow closed due to FIN Flag
+2026-10-24 17:08:14 - Forward flow closed due to FIN Flag
+2026-10-24 17:22:42 - You select: .\captures\trustlab_live_20261024_171635.pcap
+2026-10-24 17:22:42 - Out folder: .\flows
+2026-10-24 17:22:43 - CICFlowMeter received 1 pcap file
+2026-10-24 17:22:43 - Forward flow closed due to FIN Flag
+2026-10-24 17:22:43 - Forward flow closed due to FIN Flag
+2026-10-25 07:38:46 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\trustlab_live_20261025_073814.pcap
+2026-10-25 07:38:46 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-25 07:38:46 - CICFlowMeter received 1 pcap file
+2026-10-25 07:38:46 - Forward flow closed due to FIN Flag
+2026-10-25 07:38:46 - Forward flow closed due to FIN Flag
+2026-10-25 07:39:20 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\trustlab_live_20261025_073849.pcap
+2026-10-25 07:39:20 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-25 07:39:21 - CICFlowMeter received 1 pcap file
+2026-10-25 07:39:21 - Forward flow closed due to FIN Flag
+2026-10-25 07:39:55 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\trustlab_live_20261025_073923.pcap
+2026-10-25 07:39:55 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-25 07:39:55 - CICFlowMeter received 1 pcap file
+2026-10-25 07:40:29 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\trustlab_live_20261025_073958.pcap
+2026-10-25 07:40:29 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-25 07:40:29 - CICFlowMeter received 1 pcap file
+2026-10-25 07:40:29 - Forward flow closed due to FIN Flag
+2026-10-25 07:41:04 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\trustlab_live_20261025_074032.pcap
+2026-10-25 07:41:04 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-25 07:41:04 - CICFlowMeter received 1 pcap file
+2026-10-25 07:41:04 - Forward flow closed due to FIN Flag
+2026-10-25 07:41:38 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\trustlab_live_20261025_074107.pcap
+2026-10-25 07:41:38 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-25 07:41:39 - CICFlowMeter received 1 pcap file
+2026-10-25 07:42:13 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\trustlab_live_20261025_074141.pcap
+2026-10-25 07:42:13 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-25 07:42:13 - CICFlowMeter received 1 pcap file
+2026-10-25 07:42:13 - Forward flow closed due to FIN Flag
+2026-10-25 07:42:13 - Forward flow closed due to FIN Flag
+2026-10-25 07:42:13 - Forward flow closed due to FIN Flag
+2026-10-25 07:42:13 - Forward flow closed due to FIN Flag
+2026-10-25 07:42:13 - Forward flow closed due to FIN Flag
+2026-10-25 07:42:13 - Forward flow closed due to FIN Flag
+2026-10-25 07:42:47 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\trustlab_live_20261025_074215.pcap
+2026-10-25 07:42:47 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-25 07:42:47 - CICFlowMeter received 1 pcap file
+2026-10-25 07:42:47 - Forward flow closed due to FIN Flag
+2026-10-25 07:42:47 - Forward flow closed due to FIN Flag
+2026-10-25 07:42:47 - Forward flow closed due to FIN Flag
+2026-10-25 07:43:21 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\trustlab_live_20261025_074249.pcap
+2026-10-25 07:43:21 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-25 07:43:22 - CICFlowMeter received 1 pcap file
+2026-10-25 07:43:22 - Forward flow closed due to FIN Flag
+2026-10-25 07:43:22 - Forward flow closed due to FIN Flag
+2026-10-25 07:43:56 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\trustlab_live_20261025_074324.pcap
+2026-10-25 07:43:56 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-25 07:43:56 - CICFlowMeter received 1 pcap file
+2026-10-25 07:43:56 - Forward flow closed due to FIN Flag
+2026-10-25 07:43:56 - Forward flow closed due to FIN Flag
+2026-10-25 07:43:56 - Forward flow closed due to FIN Flag
+2026-10-25 07:43:56 - Forward flow closed due to FIN Flag
+2026-10-25 10:18:36 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\trustlab_live_20261025_101803.pcap
+2026-10-25 10:18:36 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-25 10:18:36 - CICFlowMeter received 1 pcap file
+2026-10-25 10:18:37 - Forward flow closed due to FIN Flag
+2026-10-25 10:18:37 - Forward flow closed due to FIN Flag
+2026-10-25 10:18:37 - Forward flow closed due to FIN Flag
+2026-10-25 10:18:37 - Forward flow closed due to FIN Flag
+2026-10-25 10:19:11 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\trustlab_live_20261025_101839.pcap
+2026-10-25 10:19:11 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-25 10:19:11 - CICFlowMeter received 1 pcap file
+2026-10-25 10:19:11 - Forward flow closed due to FIN Flag
+2026-10-25 10:19:11 - Forward flow closed due to FIN Flag
+2026-10-25 10:56:31 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\trustlab_live_20261025_105559.pcap
+2026-10-25 10:56:31 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-25 10:56:32 - CICFlowMeter received 1 pcap file
+2026-10-25 10:57:07 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\trustlab_live_20261025_105634.pcap
+2026-10-25 10:57:07 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-25 10:57:07 - CICFlowMeter received 1 pcap file
+2026-10-25 10:57:07 - Forward flow closed due to FIN Flag
+2026-10-25 10:57:07 - Forward flow closed due to FIN Flag
+2026-10-25 10:57:07 - Forward flow closed due to FIN Flag
+2026-10-25 10:57:07 - Forward flow closed due to FIN Flag
+2026-10-25 10:57:07 - Forward flow closed due to FIN Flag
+2026-10-25 10:57:07 - Forward flow closed due to FIN Flag
+2026-10-25 10:57:07 - Forward flow closed due to FIN Flag
+2026-10-25 10:57:07 - Forward flow closed due to FIN Flag
+2026-10-25 10:57:07 - Forward flow closed due to FIN Flag
+2026-10-25 10:57:42 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\trustlab_live_20261025_105710.pcap
+2026-10-25 10:57:42 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-25 10:57:42 - CICFlowMeter received 1 pcap file
+2026-10-25 10:57:43 - Forward flow closed due to FIN Flag
+2026-10-25 11:34:43 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261025_113426_424143.pcap
+2026-10-25 11:34:43 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-25 11:34:43 - CICFlowMeter received 1 pcap file
+2026-10-25 11:34:43 - Forward flow closed due to FIN Flag
+2026-10-25 11:43:28 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\trustlab_live_20261025_114256.pcap
+2026-10-25 11:43:28 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-25 11:43:29 - CICFlowMeter received 1 pcap file
+2026-10-25 11:43:29 - Forward flow closed due to FIN Flag
+2026-10-25 11:44:03 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\trustlab_live_20261025_114331.pcap
+2026-10-25 11:44:03 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-25 11:44:04 - CICFlowMeter received 1 pcap file
+2026-10-25 11:44:04 - Forward flow closed due to FIN Flag
+2026-10-25 11:44:04 - Forward flow closed due to FIN Flag
+2026-10-25 12:01:46 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261025_120129_595791.pcap
+2026-10-25 12:01:46 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-25 12:01:46 - CICFlowMeter received 1 pcap file
+2026-10-25 12:01:46 - Forward flow closed due to FIN Flag
+2026-10-25 12:01:46 - Forward flow closed due to FIN Flag
+2026-10-25 12:18:52 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261025_121835_659852.pcap
+2026-10-25 12:18:52 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-25 12:18:52 - CICFlowMeter received 1 pcap file
+2026-10-25 12:18:52 - Forward flow closed due to FIN Flag
+2026-10-25 12:18:52 - Forward flow closed due to FIN Flag
+2026-10-25 12:21:42 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261025_122125_636096.pcap
+2026-10-25 12:21:42 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-25 12:21:42 - CICFlowMeter received 1 pcap file
+2026-10-25 12:21:43 - Forward flow closed due to FIN Flag
+2026-10-25 12:21:43 - Forward flow closed due to FIN Flag
+2026-10-25 12:21:43 - Forward flow closed due to FIN Flag
+2026-10-25 12:27:41 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261025_122724_501793.pcap
+2026-10-25 12:27:41 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-25 12:27:41 - CICFlowMeter received 1 pcap file
+2026-10-25 12:27:41 - Forward flow closed due to FIN Flag
+2026-10-25 12:27:41 - Forward flow closed due to FIN Flag
+2026-10-25 12:27:41 - Forward flow closed due to FIN Flag
+2026-10-25 12:31:24 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261025_123108_117139.pcap
+2026-10-25 12:31:24 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-25 12:31:25 - CICFlowMeter received 1 pcap file
+2026-10-25 12:31:25 - Forward flow closed due to FIN Flag
+2026-10-25 12:36:41 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\live_capture_20261025_123624_608532.pcap
+2026-10-25 12:36:41 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-25 12:36:41 - CICFlowMeter received 1 pcap file
+2026-10-25 12:36:42 - Forward flow closed due to FIN Flag
+2026-10-25 12:36:42 - Forward flow closed due to FIN Flag
+2026-10-25 13:07:05 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\trustlab_live_20261025_130633.pcap
+2026-10-25 13:07:05 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-25 13:07:05 - CICFlowMeter received 1 pcap file
+2026-10-25 13:07:06 - Forward flow closed due to FIN Flag
+2026-10-25 13:07:06 - Forward flow closed due to FIN Flag
+2026-10-25 13:07:06 - Forward flow closed due to FIN Flag
+2026-10-25 13:07:06 - Forward flow closed due to FIN Flag
+2026-10-25 13:07:40 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\trustlab_live_20261025_130708.pcap
+2026-10-25 13:07:40 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-25 13:07:40 - CICFlowMeter received 1 pcap file
+2026-10-25 13:07:40 - Forward flow closed due to FIN Flag
+2026-10-25 13:08:14 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\trustlab_live_20261025_130742.pcap
+2026-10-25 13:08:14 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-25 13:08:14 - CICFlowMeter received 1 pcap file
+2026-10-25 13:08:14 - Forward flow closed due to FIN Flag
+2026-10-25 13:08:48 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\trustlab_live_20261025_130816.pcap
+2026-10-25 13:08:48 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-25 13:08:48 - CICFlowMeter received 1 pcap file
+2026-10-25 13:09:22 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\trustlab_live_20261025_130850.pcap
+2026-10-25 13:09:22 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-25 13:09:22 - CICFlowMeter received 1 pcap file
+2026-10-25 13:09:57 - You select: C:\Users\PC\Desktop\Monday\web-anomaly-detection\captures\trustlab_live_20261025_130925.pcap
+2026-10-25 13:09:57 - Out folder: C:\Users\PC\Desktop\Monday\web-anomaly-detection\flows
+2026-10-25 13:09:57 - CICFlowMeter received 1 pcap file
+2026-10-25 13:09:57 - Forward flow closed due to FIN Flag

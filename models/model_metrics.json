@@ -1,17 +1,48 @@
 {
-    "accuracy": 0.957505,
-    "precision": 0.8514687483479885,
-    "recall": 0.9985534201281256,
-    "f1_score": 0.9191641541197842,
-    "roc_auc": 0.997856588031317,
+  "dataset": "CIC-IDS-2017",
+  "evaluation_type": "Held-out test partition",
+  "rows_evaluated": 200000,
+  "threshold_source": "CIC-IDS-2017 validation partition",
+  "validation_threshold_metrics": {
+    "threshold": 0.34,
+    "accuracy": 0.99888,
+    "precision": 0.9955979014653561,
+    "recall": 0.997643362136685,
+    "f1_score": 0.9966195822769528,
+    "roc_auc": 0.9999430904173616,
     "confusion_matrix": [
-        [
-            143181,
-            8429
-        ],
-        [
-            70,
-            48320
-        ]
+      [
+        166756,
+        146
+      ],
+      [
+        78,
+        33020
+      ]
     ]
+  },
+  "test_metrics": {
+    "threshold": 0.34,
+    "accuracy": 0.9989,
+    "precision": 0.9951802873753652,
+    "recall": 0.9981871468713176,
+    "f1_score": 0.996681449301596,
+    "roc_auc": 0.9999241282828347,
+    "confusion_matrix": [
+      [
+        166743,
+        160
+      ],
+      [
+        60,
+        33037
+      ]
+    ]
+  },
+  "split_sizes": {
+    "train": 600000,
+    "validation": 200000,
+    "test": 200000
+  },
+  "note": "CIC-IDS-2018 was not used for training or threshold selection."
 }
