@@ -48,29 +48,41 @@ def _find(cols, *names):
     return None
 
 
+
 def find_detection_table(conn):
-    # Prefer the table written by the current TrustLab detector.
-    if "trustlab_detections" in get_tables(conn):
+    tables = get_tables(conn)
+
+    # Prefer the table populated by the dashboard's TRUSTLab live detector.
+    if "trustlab_detections" in tables:
         return "trustlab_detections"
 
+    # Fallback for the other detector or older database layouts.
+    if "detections" in tables:
+        return "detections"
+
+    # Keep the existing fallback logic below this point.
     candidates = []
-    for table in get_tables(conn):
+
+    for table in tables:
         cols = {c.lower() for c in get_columns(conn, table)}
+
         score = sum([
             5 if "prediction" in cols else 0,
             5 if "detection" in cols else 0,
-            4 if "attack_probability" in cols or "attack_prob" in cols else 0,
+            4 if "attack_probability" in cols
+                 or "attack_prob" in cols else 0,
             3 if "src_ip" in cols or "source_ip" in cols else 0,
             3 if "dst_ip" in cols or "destination_ip" in cols else 0,
         ])
+
         if score:
-            count = conn.execute(
-                f'SELECT COUNT(*) FROM "{table}"'
-            ).fetchone()[0]
-            candidates.append((score, count, table))
+            candidates.append((score, table))
 
-    return max(candidates)[2] if candidates else None
+    if candidates:
+        candidates.sort(reverse=True)
+        return candidates[0][1]
 
+    return None
 
 def _is_attack(column):
     return (

@@ -305,34 +305,39 @@ def trustlab_detections():
             return jsonify(empty_response)
 
         # Count the records in the independent detector's table.
-        rows = conn.execute("""
-            SELECT prediction, detection
+        counts = conn.execute("""
+            SELECT
+                COUNT(*) AS total,
+                SUM(
+                    CASE
+                        WHEN UPPER(TRIM(COALESCE(detection, ''))) LIKE '%ATTACK%'
+                            OR (
+                                TRIM(CAST(prediction AS TEXT)) = '1'
+                                AND UPPER(TRIM(COALESCE(detection, '')))
+                                    NOT LIKE '%NORMAL%'
+                                AND UPPER(TRIM(COALESCE(detection, '')))
+                                    NOT LIKE '%BENIGN%'
+                            )
+                        THEN 1 ELSE 0
+                    END
+                ) AS attacks,
+                SUM(
+                    CASE
+                        WHEN UPPER(TRIM(COALESCE(detection, ''))) LIKE '%NORMAL%'
+                            OR UPPER(TRIM(COALESCE(detection, ''))) LIKE '%BENIGN%'
+                            OR (
+                                TRIM(CAST(prediction AS TEXT)) = '0'
+                                AND TRIM(COALESCE(detection, '')) = ''
+                            )
+                        THEN 1 ELSE 0
+                    END
+                ) AS normal
             FROM trustlab_detections
-        """).fetchall()
+        """).fetchone()
 
-        total = len(rows)
-        attacks = 0
-        normal = 0
-
-        for row in rows:
-            label = str(
-                row["detection"] or ""
-            ).strip().upper()
-
-            prediction = str(
-                row["prediction"]
-                if row["prediction"] is not None
-                else ""
-            ).strip()
-
-            if "ATTACK" in label:
-                attacks += 1
-            elif "NORMAL" in label or "BENIGN" in label:
-                normal += 1
-            elif prediction == "1":
-                attacks += 1
-            elif prediction == "0":
-                normal += 1
+        total = counts["total"] or 0
+        attacks = counts["attacks"] or 0
+        normal = counts["normal"] or 0
 
         # Retrieve the most recent records for display.
         records = conn.execute("""

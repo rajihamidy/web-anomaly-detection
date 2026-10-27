@@ -33,8 +33,16 @@ except ImportError:
     from .alert_manager import AlertManager
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
-MODEL_PATH = PROJECT_ROOT / "models" / "web_attack_detection_pipeline.joblib"
-THRESHOLD_PATH = PROJECT_ROOT / "models" / "detection_threshold.json"
+
+MODEL_PATH = (
+    PROJECT_ROOT / "models" / "trustlab_rf_independent_pipeline.joblib"
+)
+SCHEMA_PATH = (
+    PROJECT_ROOT / "models" / "trustlab_rf_independent_schema.json"
+)
+THRESHOLD_PATH = (
+    PROJECT_ROOT / "models" / "trustlab_rf_independent_threshold.json"
+)
 FLOWS_DIR = PROJECT_ROOT / "flows"
 RESULTS_DIR = PROJECT_ROOT / "results"
 CAPTURES_DIR = PROJECT_ROOT / "captures"
@@ -101,36 +109,90 @@ def print_header() -> None:
 
 
 def load_model():
-    if not MODEL_PATH.exists():
-        raise FileNotFoundError(f"Model not found:\n{MODEL_PATH}")
+    global MODEL_FEATURES
+
+    required_files = (MODEL_PATH, SCHEMA_PATH, THRESHOLD_PATH)
+
+    for path in required_files:
+        if not path.is_file():
+            raise FileNotFoundError(
+                f"Required TRUSTLab model/configuration file not found:\n{path}"
+            )
+
+    schema = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
+    features = schema.get("input_features")
+
+    if not isinstance(features, list) or not features:
+        raise ValueError(
+            f"'input_features' is missing or invalid in:\n{SCHEMA_PATH}"
+        )
+
+    if len(features) != len(set(features)):
+        raise ValueError("The TRUSTLab schema contains duplicate feature names.")
+
     model = joblib.load(MODEL_PATH)
-    try:
-        expected = model.named_steps["preprocessing"].n_features_in_
-    except Exception:
-        expected = "Unknown"
-    try:
-        classes = model.named_steps["classifier"].classes_
-    except Exception:
-        classes = "Unknown"
-    print(f"Expected input features: {expected}")
-    print(f"Classifier classes: {classes}")
+
+    if not hasattr(model, "predict_proba"):
+        raise TypeError(
+            "The loaded TRUSTLab model does not support predict_proba()."
+        )
+
+    # Discover classifier classes from the model or pipeline.
+    classes = getattr(model, "classes_", None)
+
+    if classes is None and hasattr(model, "named_steps"):
+        for step in reversed(list(model.named_steps.values())):
+            if hasattr(step, "classes_"):
+                classes = step.classes_
+                break
+
+    if classes is None:
+        raise ValueError(
+            "Cannot identify model classes. Check the saved model artifact."
+        )
+
+    if 1 not in list(classes):
+        raise ValueError(
+            f"Expected attack class 1, but model classes are {list(classes)}."
+        )
+
+    MODEL_FEATURES = features
+
+    print("\nTRUSTLab replacement model loaded successfully.")
+    print(f"Model file      : {MODEL_PATH}")
+    print(f"Schema file     : {SCHEMA_PATH}")
+    print(f"Model features  : {len(MODEL_FEATURES)}")
+    print(f"Model classes   : {list(classes)}")
+
     return model
 
-
 def load_detection_threshold() -> float:
-    if not THRESHOLD_PATH.exists():
-        print("\nWARNING: detection_threshold.json not found. Using threshold: 0.50")
-        return 0.50
-    metadata = json.loads(THRESHOLD_PATH.read_text(encoding="utf-8"))
-    if "threshold" not in metadata:
-        raise ValueError("detection_threshold.json does not contain a threshold value.")
-    threshold = float(metadata["threshold"])
-    if not 0.0 < threshold < 1.0:
-        raise ValueError(f"Invalid detection threshold: {threshold}")
-    print(f"\nDetection threshold: {threshold:.2f}")
-    print(f"Threshold selection metric: {metadata.get('selection_metric', 'Unknown')}")
-    return threshold
+    if not THRESHOLD_PATH.is_file():
+        raise FileNotFoundError(
+            f"TRUSTLab threshold configuration not found:\n{THRESHOLD_PATH}"
+        )
 
+    metadata = json.loads(
+        THRESHOLD_PATH.read_text(encoding="utf-8")
+    )
+
+    if "threshold" not in metadata:
+        raise ValueError(
+            f"No 'threshold' value in:\n{THRESHOLD_PATH}"
+        )
+
+    threshold = float(metadata["threshold"])
+
+    if not np.isfinite(threshold) or not 0.0 <= threshold <= 1.0:
+        raise ValueError(f"Invalid detection threshold: {threshold}")
+
+    print(f"\nDetection threshold: {threshold:.6f}")
+    print(
+        "Threshold selection metric: "
+        f"{metadata.get('selection_metric', 'Not specified')}"
+    )
+
+    return threshold
 
 def find_cicflowmeter():
     for name in ("cfm.bat", "CICFlowMeter.bat"):
@@ -161,18 +223,127 @@ def get_latest_flow_file():
 
 
 def prepare_features(df: pd.DataFrame) -> pd.DataFrame:
-    df = df.copy()
-    df.columns = df.columns.astype(str).str.strip()
-    df.rename(columns=LIVE_TO_MODEL, inplace=True)
-    drop = ["Flow ID", "Src IP", "Dst IP", "Src Port", "Protocol", "Timestamp", "Label"]
-    df.drop(columns=[c for c in drop if c in df.columns], inplace=True, errors="ignore")
-    missing = [f for f in MODEL_FEATURES if f not in df.columns]
+    if not MODEL_FEATURES:
+        raise RuntimeError(
+            "Model features have not been loaded. Call load_model() first."
+        )
+
+    raw = df.copy()
+    raw.columns = raw.columns.astype(str).str.strip()
+
+    # TRUSTLab training header -> corresponding live CICFlowMeter header.
+    aliases = {
+        "Tot Fwd Pkts": "Total Fwd Packet",
+        "Tot Bwd Pkts": "Total Bwd packets",
+        "TotLen Fwd Pkts": "Total Length of Fwd Packet",
+        "TotLen Bwd Pkts": "Total Length of Bwd Packet",
+        "Fwd Pkt Len Max": "Fwd Packet Length Max",
+        "Fwd Pkt Len Min": "Fwd Packet Length Min",
+        "Fwd Pkt Len Mean": "Fwd Packet Length Mean",
+        "Fwd Pkt Len Std": "Fwd Packet Length Std",
+        "Bwd Pkt Len Max": "Bwd Packet Length Max",
+        "Bwd Pkt Len Min": "Bwd Packet Length Min",
+        "Bwd Pkt Len Mean": "Bwd Packet Length Mean",
+        "Bwd Pkt Len Std": "Bwd Packet Length Std",
+        "Pkt Len Min": "Packet Length Min",
+        "Pkt Len Max": "Packet Length Max",
+        "Pkt Len Mean": "Packet Length Mean",
+        "Pkt Len Std": "Packet Length Std",
+        "Pkt Len Var": "Packet Length Variance",
+        "Flow Pkts/s": "Flow Packets/s",
+        "Flow Byts/s": "Flow Bytes/s",
+        "Fwd IAT Tot": "Fwd IAT Total",
+        "Bwd IAT Tot": "Bwd IAT Total",
+        "FIN Flag Cnt": "FIN Flag Count",
+        "SYN Flag Cnt": "SYN Flag Count",
+        "RST Flag Cnt": "RST Flag Count",
+        "PSH Flag Cnt": "PSH Flag Count",
+        "ACK Flag Cnt": "ACK Flag Count",
+        "URG Flag Cnt": "URG Flag Count",
+        "ECE Flag Cnt": "ECE Flag Count",
+        "Pkt Size Avg": "Average Packet Size",
+        "Fwd Seg Size Avg": "Fwd Segment Size Avg",
+        "Bwd Seg Size Avg": "Bwd Segment Size Avg",
+        "Fwd Byts/b Avg": "Fwd Bytes/Bulk Avg",
+        "Bwd Byts/b Avg": "Bwd Bytes/Bulk Avg",
+        "Fwd Pkts/b Avg": "Fwd Packet/Bulk Avg",
+        "Bwd Pkts/b Avg": "Bwd Packet/Bulk Avg",
+        "Fwd Blk Rate Avg": "Fwd Bulk Rate Avg",
+        "Bwd Blk Rate Avg": "Bwd Bulk Rate Avg",
+        "Fwd Header Len": "Fwd Header Length",
+        "Bwd Header Len": "Bwd Header Length",
+        "Subflow Fwd Pkts": "Subflow Fwd Packets",
+        "Subflow Fwd Byts": "Subflow Fwd Bytes",
+        "Subflow Bwd Pkts": "Subflow Bwd Packets",
+        "Subflow Bwd Byts": "Subflow Bwd Bytes",
+        "Init Fwd Win Byts": "FWD Init Win Bytes",
+        "Init Bwd Win Byts": "Bwd Init Win Bytes",
+    }
+
+    # Reverse the previous detector's mapping as a second fallback.
+    reverse_live = {
+        model_name: live_name
+        for live_name, model_name in LIVE_TO_MODEL.items()
+    }
+
+    selected_columns = {}
+
+    for feature in MODEL_FEATURES:
+        candidates = [
+            feature,
+            aliases.get(feature),
+            reverse_live.get(feature),
+        ]
+
+        source = next(
+            (
+                name for name in candidates
+                if name is not None and name in raw.columns
+            ),
+            None,
+        )
+
+        if source is not None:
+            selected_columns[feature] = source
+
+    missing = [
+        feature for feature in MODEL_FEATURES
+        if feature not in selected_columns
+    ]
+
     if missing:
-        raise ValueError("Missing model features:\n" + "\n".join(f"  - {f}" for f in missing))
-    X = df[MODEL_FEATURES].copy()
-    for col in X.columns:
-        X[col] = pd.to_numeric(X[col], errors="coerce")
+        raise ValueError(
+            "Live CICFlowMeter CSV is missing TRUSTLab features:\n  - "
+            + "\n  - ".join(missing)
+            + "\nDo not substitute zeros. Compare the training schema "
+              "with the actual live CSV headers."
+        )
+
+    X = pd.DataFrame(
+        {
+            feature: pd.to_numeric(
+                raw[selected_columns[feature]], errors="coerce"
+            )
+            for feature in MODEL_FEATURES
+        },
+        index=raw.index,
+    )
+
     X.replace([np.inf, -np.inf], np.nan, inplace=True)
+
+    invalid = X.isna().sum()
+    invalid = invalid[invalid > 0]
+
+    if not invalid.empty:
+        details = ", ".join(
+            f"{feature}: {count}"
+            for feature, count in invalid.items()
+        )
+        raise ValueError(
+            "Missing or invalid numeric values in model inputs: "
+            + details
+        )
+
     return X
 
 
@@ -233,12 +404,29 @@ def predict_file(flow_file, model, detection_threshold, save_result=True,
 
     X = prepare_features(df)
     print(f"Features supplied to model: {X.shape[1]}")
-
+   
     probabilities = model.predict_proba(X)
-    classes = list(model.named_steps["classifier"].classes_)
+
+    classes = getattr(model, "classes_", None)
+
+    if classes is None and hasattr(model, "named_steps"):
+        for step in reversed(list(model.named_steps.values())):
+            if hasattr(step, "classes_"):
+                classes = step.classes_
+                break
+
+    if classes is None:
+        raise ValueError("Unable to determine the loaded model's classes.")
+
+    classes = list(classes)
+
     if 1 not in classes:
-        raise ValueError("Model does not contain class 1 (ATTACK).")
+        raise ValueError(
+            f"Model has no attack class 1. Available classes: {classes}"
+        )
+
     attack_probability = probabilities[:, classes.index(1)]
+
     predictions = (attack_probability >= detection_threshold).astype(int)
 
     result_columns = [c for c in ["Timestamp", "Src IP", "Src Port", "Dst IP", "Dst Port", "Protocol"] if c in df.columns]

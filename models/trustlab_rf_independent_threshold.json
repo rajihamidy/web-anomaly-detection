@@ -1,6 +1,6 @@
 {
-  "threshold": 0.4164190587144984,
+  "threshold": 0.906,
   "selection_method": "maximum validation F1",
-  "validation_f1_at_selected_threshold": 0.9991315416919472,
+  "validation_f1_at_selected_threshold":0.99274,
   "random_state": 42
 }

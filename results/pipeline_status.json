@@ -4,10 +4,10 @@
   "flow_extraction": "STOPPED",
   "ml_detection": "WAITING",
   "database": "CONNECTED",
-  "cycle": 0,
-  "last_activity": "2026-10-25 13:10:15",
-  "last_capture": "C:\\Users\\PC\\Desktop\\Monday\\web-anomaly-detection\\captures\\trustlab_live_20261025_130959.pcap",
-  "last_flow": "C:\\Users\\PC\\Desktop\\Monday\\web-anomaly-detection\\flows\\trustlab_live_20261025_130925.pcap_Flow.csv",
-  "last_detection": "2026-10-25 13:10:09",
+  "cycle": 9,
+  "last_activity": "2026-10-27 03:12:17",
+  "last_capture": "C:\\Users\\PC\\Desktop\\Monday\\web-anomaly-detection\\captures\\trustlab_live_20261027_031145.pcap",
+  "last_flow": "C:\\Users\\PC\\Desktop\\Monday\\web-anomaly-detection\\flows\\trustlab_live_20261027_030050.pcap_Flow.csv",
+  "last_detection": "2026-10-27 03:11:57",
   "last_error": null
 }
