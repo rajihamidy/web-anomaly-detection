@@ -1,16 +1,12 @@
-# Python virtual environment
+# Python environments
 venv/
 .venv/
-
-# Python cache
 __pycache__/
 *.py[cod]
 
-# Environment variables and secrets
+# Secrets and databases
 .env
 .env.*
-
-# Local databases
 *.db
 *.sqlite
 *.sqlite3
@@ -20,10 +16,15 @@ __pycache__/
 logs/
 results/
 
-# IDE settings
+# Large research datasets
+datasets/
+
+# IDE files
 .vscode/
 
-# OS files
+# CICFlowMeter
+CICFlowMeter/
+
+# Operating system files
 .DS_Store
 Thumbs.db
-CICFlowMeter/
